@@ -50,6 +50,29 @@ function sieve(input,{gridMax=80,shiftMax=100,baseBudget=2000,exactBudget=100000
   for(let j=0n;j<d;j++)if(good(V,a+j*b,b*d))return finish("composite_shift",[a+j*b,b*d],{divisor:String(d)});
   throw Error("shift lemma violation");
  }
+ // Separated-block criterion using explicitly verified base margins.
+ for(let m=18;m>=10;m--){
+  const U=V.slice(0,m),E=V.slice(m),M=U[m-1],n=BigInt(m+1);
+  const base=grid(U,20,n);if(!base)continue;
+  const radA=20n-n,radB=20n*n*M;
+  let sA=0n,sB=1n;
+  for(const v of E){const t=reduce(sA*v+sB,sB*v);[sA,sB]=t;}
+  // (9/100) sum 1/v < (1-r/10)*2*radius
+  if(9n*sA*radB>=20n*(10n-BigInt(E.length))*radA*sB)continue;
+  const [a,b]=base;
+  const lo=reduce(a*radB-radA*b,b*radB),hi=reduce(a*radB+radA*b,b*radB);
+  if(good(V,...lo))return finish("separated_block",lo);
+  const floor=(x,y)=>x>=0n?x/y:-((-x+y-1n)/y);
+  let visited=0,limited=false;
+  outer:for(const v of E)for(let j=floor(v*lo[0],lo[1])-1n;;j++){
+    const x=20n*j+1n,y=20n*v;
+    if(x*hi[1]>hi[0]*y)break;
+    if(x*lo[1]<lo[0]*y)continue;
+    if(visited++>=baseBudget){limited=true;break outer;}
+    if(good(V,x,y))return finish("separated_block",[x,y],{base_count:m});
+  }
+  if(!limited)throw Error("separated block lemma violation");
+ }
  const r=exact(V,exactBudget);
  return r.status==="PASS"?finish("exact_endpoint",r.time,{visited:r.visited}):r;
 }
@@ -77,6 +100,11 @@ function demo(){
  const force=tight.map(v=>v+20n);
  const fallback=exact(force,100000),timeout=exact(force,0),negative=exact([1n,2n,3n],100,3n);
  if(fallback.status!=="PASS"||!good(force,...fallback.time)||timeout.status!=="UNKNOWN"||negative.status!=="EMPTY_EXACT")throw Error("fallback regression");
+ const W=[1n,...Array.from({length:17},(_,i)=>60n*BigInt(i+1)),232792560n];
+ const X=[...Array.from({length:18},(_,i)=>BigInt(i+1)),232792560n];
+ const shiftTest=sieve(W,{gridMax:0,shiftMax:100,exactBudget:0});
+ const blockTest=sieve(X,{gridMax:0,shiftMax:0,exactBudget:0});
+ if(shiftTest.stage!=="composite_shift"||blockTest.stage!=="separated_block")throw Error("stage regression "+JSON.stringify({shiftTest,blockTest}));
  const families={};const stages={};let checked=0;
  for(const {family,V} of cases){
   const r=sieve(V);const f=families[family]??={total:0,pass:0,unknown:0,empty:0,stages:{}};
@@ -84,7 +112,7 @@ function demo(){
    f.pass++;checked++;stages[r.stage]=(stages[r.stage]??0)+1;f.stages[r.stage]=(f.stages[r.stage]??0)+1;
   }else if(r.status==="UNKNOWN")f.unknown++;else f.empty++;
  }
- return {total:cases.length,verified:checked,stages,families,regression:{fallback:fallback.status,budget_zero:timeout.status,artificial_N3_empty:negative.status},scope:"Deterministic examples only; no complete LRC proof"};
+ return {total:cases.length,verified:checked,stages,families,regression:{fallback:fallback.status,budget_zero:timeout.status,artificial_N3_empty:negative.status,forced_shift:shiftTest,forced_block:blockTest},scope:"Deterministic examples only; no complete LRC proof"};
 }
 const args=process.argv.slice(2);
 console.log(JSON.stringify(args[0]==="--demo"?demo():sieve(args.map(BigInt)),null,2));
