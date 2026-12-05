@@ -1,0 +1,62 @@
+{
+  "tested": 900,
+  "certified": 572,
+  "not_certified": 328,
+  "rows": [
+    {
+      "base_count": 10,
+      "extra_count": 9,
+      "tested": 100,
+      "certified": 2
+    },
+    {
+      "base_count": 11,
+      "extra_count": 8,
+      "tested": 100,
+      "certified": 47
+    },
+    {
+      "base_count": 12,
+      "extra_count": 7,
+      "tested": 100,
+      "certified": 62
+    },
+    {
+      "base_count": 13,
+      "extra_count": 6,
+      "tested": 100,
+      "certified": 69
+    },
+    {
+      "base_count": 14,
+      "extra_count": 5,
+      "tested": 100,
+      "certified": 74
+    },
+    {
+      "base_count": 15,
+      "extra_count": 4,
+      "tested": 100,
+      "certified": 77
+    },
+    {
+      "base_count": 16,
+      "extra_count": 3,
+      "tested": 100,
+      "certified": 79
+    },
+    {
+      "base_count": 17,
+      "extra_count": 2,
+      "tested": 100,
+      "certified": 80
+    },
+    {
+      "base_count": 18,
+      "extra_count": 1,
+      "tested": 100,
+      "certified": 82
+    }
+  ],
+  "scope": "Structured deterministic instances only; not a general LRC proof"
+}
