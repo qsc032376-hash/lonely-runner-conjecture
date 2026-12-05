@@ -1,0 +1,29 @@
+{
+  "D": 79996,
+  "n": 20000,
+  "k": 4,
+  "h": "1/20000",
+  "beta": "10019/190000",
+  "mean": "169981/190000",
+  "epsilon": "40960000000000000025183349712391280534553375/633066141615265256350401384460479751022939248672",
+  "approx": {
+    "epsilon": 0.00006470098036753436,
+    "peel_integral_lower": 0.002580841876015649,
+    "peel_gap": 0.0025161408956481143,
+    "parallel_core_good_lower": 0.0010959752321981423,
+    "parallel_integral_lower": 0.00044882887819907473,
+    "parallel_gap": 0.0003841278978315404,
+    "uniform_rank_ge3_gap": 0.0378657702445028,
+    "fibre_core_good_lower": 0.004463527239150508,
+    "fibre_integral_lower": 0.0018279244500269385,
+    "fibre_gap": 0.0017632234696594042,
+    "minimum_low_rank_gap": 0.05703993667186027
+  },
+  "parallel_core_good_lower": "177/161500",
+  "fibre_core_good_lower": "2417/541500",
+  "compression_checks": 100,
+  "coefficient_cap": 324,
+  "remaining": "U_(2,11) direct sum seven coloops, or rank>=10",
+  "status": "PASS",
+  "scope": "Actual local Python Fraction run. Exact long rational values reproducible from script. Not unconditional rank ten or full LRC19."
+}
