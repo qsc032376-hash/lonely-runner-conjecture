@@ -1,0 +1,52 @@
+{
+  "small": [
+    {
+      "p": 3,
+      "enumerated": 9,
+      "mixed": 4
+    },
+    {
+      "p": 5,
+      "enumerated": 625,
+      "mixed": 368
+    },
+    {
+      "p": 7,
+      "enumerated": 117649,
+      "mixed": 70992
+    }
+  ],
+  "rows": [
+    {
+      "p": 19,
+      "Q": 324,
+      "pass": 200,
+      "skipped": 0
+    },
+    {
+      "p": 19,
+      "Q": 325,
+      "pass": 200,
+      "skipped": 0
+    },
+    {
+      "p": 19,
+      "Q": 326,
+      "pass": 200,
+      "skipped": 0
+    },
+    {
+      "p": 19,
+      "Q": 592,
+      "pass": 200,
+      "skipped": 0
+    },
+    {
+      "p": 19,
+      "Q": 1000,
+      "pass": 200,
+      "skipped": 0
+    }
+  ],
+  "scope": "Exact regression checks supplement algebraic proof; not a prime-gate replay"
+}
