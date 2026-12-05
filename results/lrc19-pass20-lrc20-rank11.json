@@ -1,0 +1,37 @@
+{
+  "LRC20": {
+    "h": "1/380",
+    "first_degree": 1570,
+    "n": 315,
+    "k": 5,
+    "Z_over_19E": 1.0264660541343174,
+    "chebyshev_degree": 643,
+    "chebyshev_mass_lower": "5844256701942459333/304000000000000000",
+    "chebyshev_mass_lower_approx": 19.22452862481072,
+    "previous_mass_lower_approx": 18.923591318155736,
+    "cells_used": 31,
+    "rank_lower_bound": 11,
+    "external_dependency": "Chen-Cusick classical bound for 11 nonzero speeds"
+  },
+  "LRC19": {
+    "profile": [
+      9,
+      12,
+      32,
+      54,
+      87,
+      104,
+      147,
+      288,
+      852,
+      12298
+    ],
+    "B": "74903824276780430131200000",
+    "cutoff": "364332201282260012158156799872",
+    "margin": "1/2846345322517656344985600000",
+    "kernel_ratio_upper": 6.022553124796104e-10,
+    "pair_regression_checks": 160,
+    "necessary_condition": "At rank ten and rank-one core, exactly one 19-divisible frequency p0; some nondivisible pair u,v has (u+v)/gcd(u,v) divisible by 19 and gcd(u,v) does not divide p0."
+  },
+  "status": "PASS"
+}
