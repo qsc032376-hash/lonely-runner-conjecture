@@ -1,0 +1,47 @@
+{
+  "D": 79996,
+  "b": "10019/95000",
+  "epsilon_approx": 0.00006470098036753436,
+  "required_good_measure_approx": 0.0000647763786067576,
+  "C9_approx": 0.0004493519136606168,
+  "split10_good_lower_approx": 0.00017420348331856095,
+  "split10_kernel_gap_approx": 0.00010929973403755425,
+  "peel2_good_lower_approx": 0.0003545717700192332,
+  "all_small_components_good_lower_approx": 0.0025838494182825484,
+  "core_exclusion_tests": 24,
+  "minimum_core_kernel_gap_approx": 0.002238845470898667,
+  "grouped_correction": [
+    {
+      "d": 5,
+      "N": 15,
+      "core_good_lower": "1026675127175985251010787/7737809375000000000000000",
+      "core_good_lower_approx": 0.13268291804823446,
+      "kernel_gap_approx": 0.09479983938080702
+    },
+    {
+      "d": 6,
+      "N": 16,
+      "core_good_lower": "153345778563905036291481/1934452343750000000000000",
+      "core_good_lower_approx": 0.07927090013840256,
+      "kernel_gap_approx": 0.06329373533218491
+    }
+  ],
+  "remaining": {
+    "1": "not fully classified",
+    "2": "not fully classified",
+    "3": [
+      2,
+      3
+    ],
+    "4": [
+      3
+    ],
+    "5": [],
+    "6": [],
+    "7": [],
+    "8": []
+  },
+  "status": "PASS",
+  "execution": "Actual local Python Fraction assertions, complete exact output reproducible by committed script",
+  "scope": "Necessary rank-ten structure, no unconditional rank eleven, full LRC19 or Lean verification."
+}
