@@ -1,0 +1,37 @@
+{
+  "status": "PASS",
+  "LRC19": {
+    "profile": [
+      9,
+      12,
+      32,
+      54,
+      87,
+      104,
+      147,
+      288,
+      852,
+      12298
+    ],
+    "B": "74903824276780430131200000",
+    "D": "364332201282260012158156799872",
+    "n": "2846345322517656344985600000",
+    "k": 128,
+    "ratio_upper": 6.022553124796104e-10,
+    "remaining": "at rank ten at D*, rank-one core requires exactly one frequency divisible by 19, not the largest"
+  },
+  "LRC20": {
+    "D": 24129,
+    "n": 3448,
+    "k": 7,
+    "h": "1/2000",
+    "b": "101/1000",
+    "parameter_tests": 54580,
+    "positive_case_count": 43,
+    "min_bound": "3675208745929/125000000000000",
+    "rank_lower_bound": 10,
+    "remaining": "nullity-ten core of dimension 1 or 2, with 9-d coloops"
+  },
+  "execution": "Actual local Python Fraction run; exact full outputs reproduced by script.",
+  "scope": "Structural results only, no full LRC19/LRC20 or Lean verification."
+}
