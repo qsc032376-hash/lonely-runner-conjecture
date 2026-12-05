@@ -1,0 +1,73 @@
+{
+  "degree": 600000,
+  "cutoff_count": 17100,
+  "epsilon": "1/10000",
+  "A_min": "889911/1000000",
+  "KL_exponent_lower": "600/59",
+  "checks": [
+    {
+      "rank": 0,
+      "free_coordinates": 18,
+      "upper_numerator": "9/5000",
+      "strict_gap": "888111/1000000",
+      "gap_approx": 0.888111
+    },
+    {
+      "rank": 1,
+      "free_coordinates": 17,
+      "upper_numerator": "11178883/99990000",
+      "strict_gap": "7780331789/9999000000",
+      "gap_approx": 0.7781109899989999
+    },
+    {
+      "rank": 2,
+      "free_coordinates": 16,
+      "upper_numerator": "2772223/12498750",
+      "strict_gap": "6680441689/9999000000",
+      "gap_approx": 0.6681109799979998
+    },
+    {
+      "rank": 3,
+      "free_coordinates": 15,
+      "upper_numerator": "2211779/6666000",
+      "strict_gap": "1860183863/3333000000",
+      "gap_approx": 0.5581109699969997
+    },
+    {
+      "rank": 4,
+      "free_coordinates": 14,
+      "upper_numerator": "22087793/49995000",
+      "strict_gap": "4480661489/9999000000",
+      "gap_approx": 0.4481109599959996
+    },
+    {
+      "rank": 5,
+      "free_coordinates": 13,
+      "upper_numerator": "55174487/99990000",
+      "strict_gap": "3380771389/9999000000",
+      "gap_approx": 0.3381109499949997
+    },
+    {
+      "rank": 6,
+      "free_coordinates": 12,
+      "upper_numerator": "5514449/8332500",
+      "strict_gap": "760293763/3333000000",
+      "gap_approx": 0.2281109399939994
+    },
+    {
+      "rank": 7,
+      "free_coordinates": 11,
+      "upper_numerator": "77172289/99990000",
+      "strict_gap": "1180991189/9999000000",
+      "gap_approx": 0.1181109299929993
+    },
+    {
+      "rank": 8,
+      "free_coordinates": 10,
+      "upper_numerator": "8817119/9999000",
+      "strict_gap": "81101089/9999000000",
+      "gap_approx": 0.0081109199919992
+    }
+  ],
+  "result": "RANK_AT_LEAST_9"
+}
