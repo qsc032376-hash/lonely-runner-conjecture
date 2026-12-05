@@ -1,0 +1,172 @@
+{
+  "LRC19": {
+    "grid_pattern_checks": 22800,
+    "aligned_count_at_maximum": 2,
+    "q_divisor_bound_from_pass13": "492376556490637523778377462732927633280000",
+    "scope": "At rank ten and one-dimensional core at previous cutoff D*, every maximizer has reduced denominator 19*q, q>1 divides exactly two frequencies."
+  },
+  "LRC20": {
+    "cutoff": 745,
+    "positive_bounds": 15,
+    "min_bound_approx": 0.013612346489857001,
+    "cases": [
+      {
+        "d": 4,
+        "parallel_classes": [
+          2
+        ],
+        "girth_min": 4,
+        "weighted_circuit_cap": "0",
+        "lower": "3939737593/62500000000",
+        "approx": 0.063035801488
+      },
+      {
+        "d": 4,
+        "parallel_classes": [
+          3
+        ],
+        "girth_min": 4,
+        "weighted_circuit_cap": "0",
+        "lower": "4288760597/62500000000",
+        "approx": 0.068620169552
+      },
+      {
+        "d": 4,
+        "parallel_classes": [
+          2,
+          2
+        ],
+        "girth_min": 4,
+        "weighted_circuit_cap": "0",
+        "lower": "8371553857/125000000000",
+        "approx": 0.066972430856
+      },
+      {
+        "d": 5,
+        "parallel_classes": [
+          2
+        ],
+        "girth_min": 5,
+        "weighted_circuit_cap": "546",
+        "lower": "1558014999886796443/12500000000000000000",
+        "approx": 0.12464119999094372
+      },
+      {
+        "d": 5,
+        "parallel_classes": [
+          3
+        ],
+        "girth_min": 5,
+        "weighted_circuit_cap": "286",
+        "lower": "1030647793899255631/7500000000000000000",
+        "approx": 0.1374197058532341
+      },
+      {
+        "d": 5,
+        "parallel_classes": [
+          2,
+          2
+        ],
+        "girth_min": 5,
+        "weighted_circuit_cap": "374",
+        "lower": "5004035790724075589/37500000000000000000",
+        "approx": 0.13344095441930867
+      },
+      {
+        "d": 6,
+        "parallel_classes": [
+          2
+        ],
+        "girth_min": 5,
+        "weighted_circuit_cap": "728",
+        "lower": "425212634633845087/4687500000000000000",
+        "approx": 0.09071202872188694
+      },
+      {
+        "d": 6,
+        "parallel_classes": [
+          3
+        ],
+        "girth_min": 5,
+        "weighted_circuit_cap": "2002/5",
+        "lower": "20401002881594204969/187500000000000000000",
+        "approx": 0.10880534870183575
+      },
+      {
+        "d": 6,
+        "parallel_classes": [
+          2,
+          2
+        ],
+        "girth_min": 5,
+        "weighted_circuit_cap": "2574/5",
+        "lower": "6397663037523631247/62500000000000000000",
+        "approx": 0.1023626086003781
+      },
+      {
+        "d": 7,
+        "parallel_classes": [
+          2
+        ],
+        "girth_min": 5,
+        "weighted_circuit_cap": "952",
+        "lower": "506934497958100447/9375000000000000000",
+        "approx": 0.05407301311553071
+      },
+      {
+        "d": 7,
+        "parallel_classes": [
+          3
+        ],
+        "girth_min": 5,
+        "weighted_circuit_cap": "546",
+        "lower": "977611609298756623/12500000000000000000",
+        "approx": 0.07820892874390054
+      },
+      {
+        "d": 7,
+        "parallel_classes": [
+          2,
+          2
+        ],
+        "girth_min": 5,
+        "weighted_circuit_cap": "3458/5",
+        "lower": "12920616887934947447/187500000000000000000",
+        "approx": 0.06890995673565305
+      },
+      {
+        "d": 8,
+        "parallel_classes": [
+          2
+        ],
+        "girth_min": 5,
+        "weighted_circuit_cap": "1224",
+        "lower": "42538582780803127/3125000000000000000",
+        "approx": 0.013612346489857001
+      },
+      {
+        "d": 8,
+        "parallel_classes": [
+          3
+        ],
+        "girth_min": 5,
+        "weighted_circuit_cap": "728",
+        "lower": "417986084328240067/9375000000000000000",
+        "approx": 0.04458518232834561
+      },
+      {
+        "d": 8,
+        "parallel_classes": [
+          2,
+          2
+        ],
+        "girth_min": 5,
+        "weighted_circuit_cap": "910",
+        "lower": "1199713480663817437/37500000000000000000",
+        "approx": 0.03199235948436847
+      }
+    ],
+    "scope": "At rank eleven, d>=4: at most two parallel excess; d=4 simplified girth<=3, d>=5 simplified girth<=4; d>=6 at most one parallel excess."
+  },
+  "status": "PASS"
+}
