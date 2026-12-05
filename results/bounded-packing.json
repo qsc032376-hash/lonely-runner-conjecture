@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-05",
+  "runners": 20,
+  "nonzero_speed_count": 19,
+  "algorithm": "C++17 exact residue hitting-set search with greedy disjoint-edge packing lower bound",
+  "runs": [
+    {
+      "B": 40,
+      "status": "PASS",
+      "nodes": 32075,
+      "packing_prunes": 18168,
+      "times": 812,
+      "edges": 198,
+      "covered_cases": "131282408400"
+    },
+    {
+      "B": 50,
+      "status": "PASS",
+      "nodes": 180970,
+      "packing_prunes": 114696,
+      "times": 1259,
+      "edges": 303,
+      "covered_cases": "30405943383200"
+    },
+    {
+      "B": 55,
+      "status": "PASS",
+      "nodes": 1004027,
+      "packing_prunes": 693842,
+      "times": 1520,
+      "edges": 377,
+      "covered_cases": "280576272201225"
+    },
+    {
+      "B": 60,
+      "status": "TIME_LIMIT",
+      "nodes": 10371072,
+      "packing_prunes": 7268682,
+      "times": 1806,
+      "edges": 492,
+      "covered_cases": null
+    }
+  ],
+  "scope": "bounded families only; no independently checked proof tree; B=60 not resolved"
+}
