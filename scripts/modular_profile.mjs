@@ -53,4 +53,5 @@ function profile(q, cap=300000) {
 }
 function run(max=80){if(!Number.isSafeInteger(max)||max<2||max>500)throw Error("max must be 2..500");return Array.from({length:max-1},(_,i)=>profile(i+2));}
 
-console.log(JSON.stringify(run(Number(process.argv[2]??80)),null,2));
+const arg=process.argv[2]??"80";
+if(arg==="--single"){const q=Number(process.argv[3]),cap=Number(process.argv[4]??300000);if(!Number.isSafeInteger(q)||q<2||q>500||!Number.isSafeInteger(cap)||cap<1)throw Error("invalid q or budget");console.log(JSON.stringify(profile(q,cap),null,2));}else console.log(JSON.stringify(run(Number(arg)),null,2));
