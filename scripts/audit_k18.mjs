@@ -21,12 +21,16 @@ function audit(tsv){
  }
  const all=(1<<18)-1;
  for(let mask=0;mask<=all;mask++){if(constraints.every(([z,o])=>((z&~mask)|(o&mask))!==0))valid.push(mask);}
+ const validSet=new Set(valid);const allEven=Array.from({length:18},(_,i)=>i).reduce((s,i)=>s|((i+1)%2?1<<i:0),0);
+ if(!validSet.has(allEven))throw Error('missing all-even configuration');
  const pool=new Set(valid);let orbits=0;
  const units=Array.from({length:74},(_,i)=>i).filter(a=>a%2===1&&a%37!==0);
  while(pool.size){let v=pool.values().next().value;orbits++;
-  for(const a of units){let dest=0;for(let i=0;i<18;i++){let r=(v&(1<<i))?37-(i+1):i+1;let x=a*r%74;x=Math.min(x,74-x);let j=Math.min(x,37-x)-1;if(x>18)dest|=1<<j;}if(!valid.includes(dest))throw Error("orbit closure");pool.delete(dest);}
+  for(const a of units){let dest=0;for(let i=0;i<18;i++){let r=(v&(1<<i))?37-(i+1):i+1;let x=a*r%74;x=Math.min(x,74-x);let j=Math.min(x,37-x)-1;if(x>18)dest|=1<<j;}if(!validSet.has(dest))throw Error("orbit closure");pool.delete(dest);}
  }
- return {D:String(D),prime_count:actual.length,routes,statuses,exact_e_upper_bound:true,exact_product_gt_e610:true,log_total_approx:total,margin_approx:total-609.3,product:String(P),q37_dyadic:{words:valid.length,orbits,enumerated:all+1}};
+ const traces=[1,2,3,6,9,18].map(d=>{let count=0;for(let w=0;w<1<<d;w++){const bit=i=>(w>>(i%d))&1;let ok=true;for(let i=0;i<d;i++)if(bit(i)&&bit(i+4)&&!bit(i+5)){ok=false;break;}if(ok)count++;}return count;});
+ if(valid.length!==16156||orbits!==906||JSON.stringify(traces)!==JSON.stringify([2,2,5,29,77,16157]))throw Error('q37 census mismatch');
+ return {D:String(D),prime_count:actual.length,routes,statuses,exact_e_upper_bound:true,exact_product_gt_e610:true,log_total_approx:total,margin_approx:total-609.3,product:String(P),q37_dyadic:{words:valid.length,orbits_including_all_even:orbits,primitive_words:valid.length-1,primitive_orbits:orbits-1,cyclic_word_traces:traces,enumerated:all+1}};
 }
 // Pass original pinned upstream TSV path as argument.
 import { readFileSync } from "node:fs";
