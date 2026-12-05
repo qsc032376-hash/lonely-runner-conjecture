@@ -1,0 +1,17 @@
+# Independent LRC-19 pass 2: short integer relations via Fourier positivity
+2026-12-05. We consider 18 distinct positive integer speeds v, with delta=1/19. No lower-runner hypotheses or Silver production assumptions are used. This is a necessary condition for counterexamples, not a proof of the conjecture. No originality claim relative to the literature.
+
+## Fourier identity and obstruction
+Let f_m(x)=sin^(2m)(pi*x). Its finite Fourier coefficients are (-1)^j binom(2m,m-j)/4^m for -m<=j<=m, by the binomial theorem. Put C=binom(2m,m), A=C/4^m, w_j=binom(2m,m-j)/C for j=0..m. In particular w_0=1 and the weights strictly decrease. Integrating the product f_m(v_i*t) on [0,1] and using the orthogonality of integer frequencies gives the exact normalized integral
+I_m/A^18 = sum_{a in Z^18, |a_i|<=m, a dot v=0} (-1)^(sum a_i) product_i w_|a_i|.
+If v is a counterexample, every t has a coordinate of distance <1/19. Thus the product is at most sin^(2m)(pi/19) and in fact strictly smaller than (22/133)^(2m), since pi<22/7. So I_m/A^18 < T_m=(22/133)^(2m)/A^18. The rational script checks T_9<1 (approximately .12744656). If all relations in the m=9 box had even coordinate sum, every term would be nonnegative and the zero vector contributes 1. Contradiction. Hence a short odd-sum relation exists; division by its gcd preserves oddness and the bound.
+
+## Rank-one exclusion, m=12
+Suppose the rational span of relations in [-12,12]^18 has dimension at most 1. If dimension zero, normalized integral=1. Otherwise take a primitive generator a of the integer points on this rational line, obtained by dividing one nonzero relation by its coordinate gcd. Then all relations inside the box are exactly ja with integers |j|<=floor(12/||a||_infty). Since all speeds are positive, a has at least two nonzero coordinates. If sum a_i is even, normalized integral >=1. Otherwise discard zero entries, sort absolute coefficients into a pattern p of length 2..18, gcd(p)=1, odd sum. The integral is
+R(p)=1+2 sum_{j=1}^{floor(12/max(p))} (-1)^j product_{h in p} w_(jh).
+The positive magnitudes decrease with j, so R>=1-2 product w_h. If product<=49/100, R>=1/50.
+For product>49/100 there are exactly five primitive odd-sum patterns: (1,1,1), (1,1,1,1,1), (1,1,1,1,1,1,1), (1,1,1,2), (1,2). This is exhaustively verified by sorted prefix recursion: appending an entry multiplies by w_j<=1 and larger entries decrease the product, so the cutoff discards only patterns already handled analytically. All five exact rational sums exceed 1/10000; the minimum equals 202275/1181716172 (about .00017117054), achieved at (1,1,1). The script also verifies T_12<1/10000 (about .00003266568). This contradicts the counterexample upper bound. Therefore the span of the short relations has dimension at least two.
+
+## Consequence
+Every hypothetical counterexample lies in a rational subspace of dimension at most 16 cut out by two independent bounded-coefficient linear equations; one of the two equations can be chosen with odd coefficient sum and infinity norm <=9, because that relation is also in the larger box. This is a finite union of rational subspaces, NOT a finite union of speed tuples. The number of potential subspaces is enormous. We have not ruled out their intersections with positive distinct integer speeds; no product ceiling or prime gate follows merely from this statement.
+Reproduce exact arithmetic: python3 scripts/independent_lrc19_short_relations.py.
