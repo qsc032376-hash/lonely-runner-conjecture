@@ -1,0 +1,103 @@
+{
+  "independent_rank10": {
+    "D": 34965,
+    "n": 4996,
+    "k": 7,
+    "beta": "527863/10000000",
+    "h": "29397/190000000",
+    "C9_approx": 6.365931404808122e-7,
+    "ratio": 1.0005979328529087,
+    "tests": 280576
+  },
+  "conditional_rows": [
+    {
+      "r": 10,
+      "D": 72,
+      "n": 19,
+      "k": 4,
+      "ratio": 1.0181604860220157,
+      "tests": 1335
+    },
+    {
+      "r": 11,
+      "D": 96,
+      "n": 25,
+      "k": 4,
+      "ratio": 1.1985014938171565,
+      "tests": 2056
+    },
+    {
+      "r": 12,
+      "D": 124,
+      "n": 32,
+      "k": 4,
+      "ratio": 1.04071599218396,
+      "tests": 3247
+    },
+    {
+      "r": 13,
+      "D": 168,
+      "n": 43,
+      "k": 4,
+      "ratio": 1.0614578879052672,
+      "tests": 5393
+    },
+    {
+      "r": 14,
+      "D": 236,
+      "n": 60,
+      "k": 4,
+      "ratio": 1.0581297247142032,
+      "tests": 9596
+    },
+    {
+      "r": 15,
+      "D": 352,
+      "n": 89,
+      "k": 4,
+      "ratio": 1.0000238075781613,
+      "tests": 12512
+    },
+    {
+      "r": 16,
+      "D": 600,
+      "n": 121,
+      "k": 5,
+      "ratio": 1.0256444094925024,
+      "tests": 12961
+    },
+    {
+      "r": 17,
+      "D": 1385,
+      "n": 278,
+      "k": 5,
+      "ratio": 1.009247615857865,
+      "tests": 14600
+    }
+  ],
+  "profile_H17": [
+    9,
+    12,
+    32,
+    54,
+    72,
+    72,
+    72,
+    72,
+    72,
+    72,
+    96,
+    124,
+    168,
+    236,
+    352,
+    600,
+    1385
+  ],
+  "primitive_speed_bound": "103237194532361400609704065413170558766458460",
+  "log_product_bound": 1806.9527474044432,
+  "product_bound_digits": 785,
+  "tests": 342276,
+  "status": "PASS",
+  "scope": "Actual local Fraction run summary; independent rank ten compression, conditional H17 full rank, not full LRC19; product bound weaker than existing conditional bound."
+}
