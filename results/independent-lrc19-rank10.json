@@ -1,0 +1,26 @@
+{
+  "D": 79996,
+  "rank_lower_bound": 10,
+  "conditional_speed_space_dimension_upper_bound": 8,
+  "exact": {
+    "b": "10019/95000",
+    "core_good_lower": "21320469/18050000000",
+    "triple_intersection_upper": "100380361/18050000000"
+  },
+  "approx": {
+    "epsilon": 0.00006470098036753436,
+    "triple_intersection_upper": 0.005561238836565097,
+    "core_good_lower": 0.0011811894182825484,
+    "torus_good_lower": 0.0005413861877864808,
+    "kernel_integral_lower": 0.0005407560265120031,
+    "strict_gap": 0.00047605504614446875,
+    "ratio": 8.357771759256735,
+    "prior_minimum_low_rank_gap": 0.05703993667186027,
+    "prior_peel_gap": 0.0025161408956481143,
+    "prior_parallel_gap": 0.0003841278978315404,
+    "prior_uniform_gap": 0.0378657702445028
+  },
+  "status": "PASS",
+  "execution": "Actual local Python Fraction run, all assertions passed",
+  "scope": "Unconditional necessary rank-ten condition for hypothetical LRC19 counterexamples, using earlier independent structural reduction. No full LRC19 or Lean verification."
+}
