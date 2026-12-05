@@ -1,0 +1,57 @@
+{
+  "upstream": "ce90a919f375cc6b2a72b9d4efe2ee3a8791472a",
+  "release": "k18-v1.0.0",
+  "assets": [
+    {
+      "name": "k18-ledger-and-certificates-v1.0.0.tar.gz",
+      "size": 55636,
+      "reported_digest": "sha256:9d90a981d973791f64c5b775338d01730b3249f26332df4e987c17afc0243eda",
+      "id": 832695399,
+      "url": "https://github.com/silverdavi/lonely-runner/releases/download/k18-v1.0.0/k18-ledger-and-certificates-v1.0.0.tar.gz",
+      "actual_bytes_acquired": false
+    },
+    {
+      "name": "lonely-runner-k18-paper.pdf",
+      "size": 853161,
+      "reported_digest": "sha256:d4675f5d450faf689bad03e587ee780e8fd97d393ea108b19e78abe70801c246",
+      "id": 832695393,
+      "url": "https://github.com/silverdavi/lonely-runner/releases/download/k18-v1.0.0/lonely-runner-k18-paper.pdf",
+      "actual_bytes_acquired": false
+    },
+    {
+      "name": "lonely-runner-k18-source-and-lean4-v1.0.0.tar.gz",
+      "size": 4257054,
+      "reported_digest": "sha256:104820ef659080a2b65fd1d1aba4d2e397e140b78705a185f729f7c776e6e2f2",
+      "id": 832695401,
+      "url": "https://github.com/silverdavi/lonely-runner/releases/download/k18-v1.0.0/lonely-runner-k18-source-and-lean4-v1.0.0.tar.gz",
+      "actual_bytes_acquired": false
+    },
+    {
+      "name": "SHA256SUMS.txt",
+      "size": 317,
+      "reported_digest": "sha256:46a501dd012251f26be4b4d073cb0069eb91f1fa7138e7c124456bd83bd44af9",
+      "id": 832695395,
+      "url": "https://github.com/silverdavi/lonely-runner/releases/download/k18-v1.0.0/SHA256SUMS.txt",
+      "actual_bytes_acquired": false
+    }
+  ],
+  "public_data_files": [
+    {
+      "path": "data/accel_packages_sha256.tsv",
+      "size": 722
+    },
+    {
+      "path": "data/canonical_state_k18.json",
+      "size": 2819
+    },
+    {
+      "path": "data/k18_primes.tsv",
+      "size": 9931
+    }
+  ],
+  "frozen_manifest_reported_sha256": "c80a1ec6636f87485ec9f31b1b8587ff7b5928e63e4f9ccf9b61cc76848f8af5",
+  "status": "BLOCKED_MISSING_ARTIFACT_BYTES",
+  "production_shards_replayed": 0,
+  "full_gates_independently_certified": 0,
+  "notes": "GitHub release digest is metadata, not independently recomputed. Git tree data inventory is exhaustive for pinned revision only; release archive contents unknown. Direct curl DNS failure; web and download tool failed; Zenodo API inaccessible."
+}
