@@ -1,0 +1,60 @@
+{
+  "independent_rank10": {
+    "D": 12298,
+    "h": "659/3800000",
+    "mass_lower": "87593046341952296235199/4864000000000000000000"
+  },
+  "pair_product_cutoff": 108,
+  "pairs_checked": 196,
+  "bad_ratios": [
+    "14/5",
+    "15/4",
+    "14/3",
+    "16/3",
+    "15/2",
+    "17/2",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18"
+  ],
+  "ratio_triangle_checks": 55,
+  "min_pair_overlap": "1/171",
+  "forest_overlap": "1493/21375",
+  "beta": "10561/200000",
+  "rank1_core_lower": "23509/1710000",
+  "rank2_core_lower": "306909/20000000000",
+  "conditional_degrees": {
+    "10": 33,
+    "11": 42,
+    "12": 54,
+    "13": 72,
+    "14": 100,
+    "15": 148,
+    "16": 249,
+    "17": 569
+  },
+  "H17_profile": [
+    9,
+    12,
+    32,
+    33,
+    33,
+    33,
+    33,
+    33,
+    33,
+    33,
+    42,
+    54,
+    72,
+    100,
+    148,
+    249,
+    569
+  ],
+  "H17_speed_bound": "1450561078253808676037160257599740414219",
+  "H17_log_product_upper_approx": 1605.8417345561802,
+  "scope": "Exact locally executed checks; independent rank ten compression, full rank conditional on H17. Complete script output regenerates exact product bound. Not LRC19 closure."
+}
