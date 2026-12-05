@@ -1,0 +1,46 @@
+{
+  "D": 39996,
+  "A": "84981/95000",
+  "q": "10019/95000",
+  "epsilon": "320000000000000025183349712391280534553375/4945829248565023829671325027321931561709624336",
+  "rows": [
+    {
+      "t": 1,
+      "H": "11103/100000",
+      "gap": 0.00007903874958041882,
+      "cap2": 67,
+      "cap3": 7,
+      "patterns2": 112,
+      "patterns3": 10
+    },
+    {
+      "t": 2,
+      "H": "5509/50000",
+      "gap": 0.000004468539010187896,
+      "cap2": 79,
+      "cap3": 9,
+      "patterns2": 137,
+      "patterns3": 15
+    },
+    {
+      "t": 3,
+      "H": "10907/100000",
+      "gap": 0.00004989832843995697,
+      "cap2": 103,
+      "cap3": 12,
+      "patterns2": 185,
+      "patterns3": 24
+    },
+    {
+      "t": 4,
+      "H": "269/2500",
+      "gap": 0.00003532811786972605,
+      "cap2": 174,
+      "cap3": 20,
+      "patterns2": 342,
+      "patterns3": 49
+    }
+  ],
+  "status": "PASS",
+  "scope": "Actual local Python Fraction run. Exact values and pattern lists reproducible from script. Conditional rank-nine profile only."
+}
