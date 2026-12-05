@@ -1,0 +1,27 @@
+{
+  "source": "Allikvere arXiv:2609.02604v2 Theorem 3.8",
+  "conditional_on": "LRC(m) for all m<n; cited flag bound",
+  "results": [
+    {
+      "n": 18,
+      "total_runners": 19,
+      "shape_intervals": 10000,
+      "ratio_min_approx": 1.4823809765248697,
+      "K_num": "7621706666862296418948364832400737",
+      "K_den": "2545945216478033872593662773625880086079291055920759652076814336000000000000",
+      "log_product_ceiling_approx": 798.4725186031028,
+      "strict_integer_log_ceiling": 799
+    },
+    {
+      "n": 19,
+      "total_runners": 20,
+      "shape_intervals": 10000,
+      "ratio_min_approx": 1.4539141414141419,
+      "K_num": "1857769",
+      "K_den": "1575149299091137394777844352065234375000000000000000",
+      "log_product_ceiling_approx": 913.4528444450432,
+      "strict_integer_log_ceiling": 914
+    }
+  ],
+  "scope": "Independent numerical certificates, not Silver 609.3 bound"
+}
