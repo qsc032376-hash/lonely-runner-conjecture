@@ -1,0 +1,134 @@
+{
+  "upstream": "ce90a919f375cc6b2a72b9d4efe2ee3a8791472a",
+  "release": "k18-v1.0.0",
+  "date": "2026-12-05",
+  "artifacts": [
+    {
+      "name": "k18-ledger-and-certificates-v1.0.0.tar.gz",
+      "bytes": 55636,
+      "sha256": "9d90a981d973791f64c5b775338d01730b3249f26332df4e987c17afc0243eda",
+      "match": true,
+      "regular_entries": 17,
+      "unique_regular_paths": 9,
+      "identical_duplicates": 8,
+      "conflicting_duplicates": 0
+    },
+    {
+      "name": "lonely-runner-k18-source-and-lean4-v1.0.0.tar.gz",
+      "bytes": 4257054,
+      "sha256": "104820ef659080a2b65fd1d1aba4d2e397e140b78705a185f729f7c776e6e2f2",
+      "match": true,
+      "regular_entries": 142,
+      "unique_regular_paths": 68,
+      "identical_duplicates": 74,
+      "conflicting_duplicates": 0
+    },
+    {
+      "name": "SHA256SUMS.txt",
+      "bytes": 317,
+      "sha256": "46a501dd012251f26be4b4d073cb0069eb91f1fa7138e7c124456bd83bd44af9",
+      "match": true
+    }
+  ],
+  "embedded_paper": {
+    "sha256": "d4675f5d450faf689bad03e587ee780e8fd97d393ea108b19e78abe70801c246",
+    "both_copies_match": true
+  },
+  "lean_source_hashes": "28/28",
+  "scenario": {
+    "intervals": 30,
+    "values_per_interval": 75,
+    "total_values": 2250,
+    "maximum": "607.8140536809943",
+    "cell": "5,7",
+    "interval": [
+      "13/4",
+      "7/2"
+    ],
+    "interval_maxima": [
+      591.7064823022308,
+      591.8506839529585,
+      594.6710899100066,
+      595.4150094621035,
+      598.6634865905551,
+      598.6634865905551,
+      600.1779697799682,
+      600.9260186304537,
+      602.7119888423331,
+      604.2797868014334,
+      604.1672868014334,
+      603.7945741040434,
+      604.780430803022,
+      604.9833822590848,
+      607.0859980974909,
+      606.6359980974922,
+      607.2852098084195,
+      606.8352098084168,
+      606.385209808416,
+      607.744834102099,
+      607.2048341020994,
+      607.8140536809943,
+      606.0822196669232,
+      604.6898752943296,
+      606.4732472702501,
+      603.5026549956735,
+      605.9408764941275,
+      602.1785574746818,
+      600.0752137275606,
+      594.2798048508912
+    ],
+    "same_cell_keys": true,
+    "gbounds_cells": 84,
+    "genum_cells": 23,
+    "genum_caps_above_SCP": 0,
+    "nonmonotonic_gbounds": 0,
+    "scope": "Read reported outputs, not regenerate or certify their mathematical bounds."
+  },
+  "upstream_python_replay": {
+    "ledger": "PASS",
+    "companion": "PASS",
+    "odd_moment_primes": 667,
+    "histogram": [
+      447,
+      121,
+      66,
+      26,
+      5,
+      2
+    ],
+    "critical_p19_witness_counts": [
+      0,
+      0,
+      20,
+      64
+    ],
+    "subset_checks": {
+      "part_a_including_composite": 4080,
+      "part_b": 5108,
+      "part_b_extended": 1034,
+      "part_c": 12457
+    }
+  },
+  "production": {
+    "anchor_reported_bundle_files": 1282,
+    "anchor_reported_external_unit_refs": 116906,
+    "manifest_sha256": "c80a1ec6636f87485ec9f31b1b8587ff7b5928e63e4f9ccf9b61cc76848f8af5",
+    "matching_manifest_files": 0,
+    "unique_regular_paths_across_archives": 77,
+    "absent_named_files": [
+      "sbdd4.cpp",
+      "sbdd2c.cpp",
+      "mctree_h.cpp",
+      "check18c.py",
+      "gather_tree18.py",
+      "REPLAY_INSTRUCTIONS.md",
+      "THEOREM_CROSSWALK.md",
+      "coverage.py",
+      "bounds_audit.py"
+    ],
+    "shards_replayed": 0,
+    "complete_prime_gates": 0,
+    "status": "BLOCKED_MISSING_UNDERLYING_PRODUCTION_EVIDENCE"
+  },
+  "lean_build": "NOT_RUN_NO_LEAN_OR_LAKE"
+}
