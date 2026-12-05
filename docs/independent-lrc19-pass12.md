@@ -1,0 +1,33 @@
+# Independent LRC-19 pass 12 — one-dimensional divisibility caps and two-pivot forest
+2026-12-05. Sicheng theory track. No lower-LRC hypotheses or external production data used. No originality claim. Depends on the pass11 structural classification and earlier torus-transfer and overlap lemmas.
+
+## Setup
+A hypothetical counterexample has r(79996)>=10. If r=10, pass11 leaves an eleven-character rank-one core or twelve-character rank-two core, with 7 or 6 independent coloops respectively. Set delta=1/19, beta=delta+2/20000, q0=2delta, b=2beta=10019/95000. Use the pass8/9 convolution kernel. Its bad-arc upper bound eps<1/15000, verified exactly. A core beta-good Haar measure >=T=1/6000 suffices to contradict the counterexample: its kernel integral is >=(1-eps)^18 (1-b)^(8-d) T > eps, by Bernoulli and the script's rational inequalities for d=1,2.
+
+## A. One-dimensional core
+Write the eleven characters as distinct absolute nonzero integer frequencies, normalized by their common gcd. Fix a prime p, and let s be the number divisible by p (thus s<=10), m=11-s. For s>=1 and bad arc length rho equal to q0 or b, the simultaneous good measure of the divisible group is >=W(s,rho), where W=1-s*rho if s<=9 and W=1-10*rho+9*q0/17 if s=10. The latter is the ten-frequency forest estimate from pass8, valid for both arc lengths by inclusion of the original pair overlaps.
+
+At a time good for the divisible group, all p translations t+j/p preserve its goodness. Each other speed is a unit mod p; its p translated phases are equally spaced. Its open bad arc contains at most ceil(p*rho) of these phases. Thus at least p-m*ceil(p*rho) translations are simultaneously good. Averaging over t on the circle gives total good measure >=(1-m*ceil(p*rho)/p)*W(s,rho) if this multiplier is nonnegative; if negative the lower bound is trivial since W>0. At rho=q0, enlarge the bad arc to b at a cost of at most eleven times (b-q0), by a union bound on the boundary bands and Haar-uniformity of each frequency. Take the maximum of the two lower bounds, and exclude any multiplicity whose bound exceeds T.
+
+Exact arithmetic for p=19 excludes every s=2..10. The smallest lower bound is .0009229265113, exceeding T. For all p>=200, ceil(p*b)/p<=b+1/200; the nine rational lower bounds (1-(11-s)*(b+1/200))*W(s,b), s=2..10, exceed T. The script also enumerates all 46 primes below 200 and all ten possible positive multiplicities; in particular every prime >=127 divides at most one normalized core frequency (finite check for 127..199 and uniform bound beyond). These are upper multiplicity restrictions, not the global prime-divisibility gates assigned to Youyang. They do not bound the normalized core frequencies or exclude the cases s=0,1.
+
+## B. Simple two-dimensional core
+Assume all twelve core characters are pairwise rationally independent. For a triple of characters let m be the maximum absolute coefficient of its primitive integer relation. Its triple bad probability is <=b^2 tau, where tau=3/4 for m=1 (pass11), tau=1/m for m=2,3,4, and tau=1/5 for m>=5. The last two bounds follow from the pass9 equally spaced fibre lemma: tau<=ceil(m*b)/m. For m=5..10 the desired bound is checked exactly; for m>=11 use b+1/11<1/5. Let t_m count triples with primitive maximum exactly m for m=1..4.
+
+Choose two pivots p,q, and let C be their simultaneous good event. Since they are independent, mu(C)=(1-b)^2. For each remaining coordinate j,
+mu(C intersect B_j)=b-2b^2+mu(B_p intersect B_q intersect B_j)
+<=b-2b^2+b^2*tau_pqj.
+For an edge jk among the ten remaining coordinates, by the union bound within B_j intersect B_k,
+mu(C intersect B_j intersect B_k)>=b^2*(1-tau_pjk-tau_qjk).
+The lower bound may be negative; it remains valid. Use the forest union inequality on C with any spanning tree E of the remaining ten vertices. The core good measure is at least
+1-12*b+30*b^2 - b^2*[sum_j tau_pqj + sum_jk in E (tau_pjk+tau_qjk)].
+
+Average this bound over all 66 unordered pivot pairs and the ten possible rooted stars on the remaining ten vertices. Each triple appears in the bracket exactly 84 times across the 660 configurations: 30 times with two pivots, and 54 times with one pivot (3 choices of which triple member is pivot, 9 choices for the second pivot outside the triple, 2 star centers). Thus the average coefficient per triple is 7/55, also independently enumerated in the script. There are 220 triples. It follows that
+P_good >= 1-12*b+(30-28/5)*b^2 - (7/55)*b^2*E,
+where E=(11/20)*t1+(3/10)*t2+(2/15)*t3+(1/20)*t4.
+If E<=4, the right hand side is >=.0001682082175774 > T. Therefore any residual simple rank-two counterexample core must satisfy E>4, implying t1+t2+t3+t4>=8 (seven contribute at most 7*11/20=3.85). This is a necessary weighted circuit-density bound, not a full classification. The at-least-eight distinct triple supports also imply at least three independent such relations: in the span of two independent triple relations, any third distinct triple support must arise by cancellation of a shared coordinate. If supports intersect in at most one element their union has size >=5 and cannot yield a third triple by cancellation; if they intersect in two elements the union has size four and there are at most four distinct triple supports. Equal supports would give proportional relations by simplicity and rank two. This argument cannot apply to nonsimple cores, which remain open.
+
+## Execution and limits
+Actually ran the attached exact Python Fraction script locally. It checked the kernel threshold, 460 prime/multiplicity combinations, nine uniform large-prime inequalities, six finite fibre ceilings for m=5..10 (plus 2..4), and all 660 pivot/star configurations. Result file is the actual output in JSON (formatting may differ). Reproduce: python3 scripts/independent_lrc19_rank10_core_refinement.py.
+
+An exploratory projection idea: in a rank-two core choose two adjacent nonparallel rays among the signed character vectors; their sum lies strictly between them and is parallel to no character. The integer direction annihilating the sum gives nonzero frequencies for every character and identifies one pair up to sign, leaving at most eleven frequencies. This is an exact geometric reduction but does NOT provide a strict good arc by itself: the classical Chen-Cusick theorem (JNT 74 (1999), 126-133, DOI 10.1006/jnth.1998.2309) for eleven nonzero speeds gives 1/(2*11-3)=1/19, not a stronger strict margin. No external lower-runner result is used to assert closure here. Rank eleven, nonsimple rank-two cores, complete one-dimensional exclusion, global product bounds and Lean verification remain open. Youyang's prime gates untouched.
