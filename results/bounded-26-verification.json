@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "runners": 20,
+  "nonzero_speed_count": 19,
+  "max_speed": 26,
+  "checked_cases": 657800,
+  "witness_count": 41,
+  "assignment_sha256": "f2a6a22f7156f1aba6c0807856bb562a600139a7abc621e69bf9fecdc10d2135",
+  "scope": "finite bounded-speed family; no unbounded conclusion"
+}

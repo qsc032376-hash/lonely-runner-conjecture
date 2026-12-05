@@ -1,0 +1,96 @@
+{
+  "runners": 20,
+  "nonzero_speeds": 19,
+  "conditional_baseline_product_bound": "(190^18/19)^19",
+  "condition": "lower-runner LRC results required by the cited reduction; not verified here",
+  "log_bound_decimal_approximation": "1738.53789207472389251706893800182925152725021051065896619116",
+  "forced_divisor": 232792560,
+  "additional_log_prime_sum_approximation": "1719.27223376017591439652941389619069849903798570113956946336",
+  "decimal_warning": "60-digit estimates, not directed-rounding or formal certificates",
+  "canonical_grid_checks": [
+    {
+      "prime": 23,
+      "level": 1,
+      "denominator": 23,
+      "witness_numerators": [],
+      "status": "grid_blocked_not_counterexample"
+    },
+    {
+      "prime": 23,
+      "level": 2,
+      "denominator": 46,
+      "witness_numerators": [],
+      "status": "grid_blocked_not_counterexample"
+    },
+    {
+      "prime": 23,
+      "level": 4,
+      "denominator": 92,
+      "witness_numerators": [],
+      "status": "grid_blocked_not_counterexample"
+    },
+    {
+      "prime": 23,
+      "level": 8,
+      "denominator": 184,
+      "witness_numerators": [],
+      "status": "grid_blocked_not_counterexample"
+    },
+    {
+      "prime": 23,
+      "level": 16,
+      "denominator": 368,
+      "witness_numerators": [],
+      "status": "grid_blocked_not_counterexample"
+    },
+    {
+      "prime": 23,
+      "level": 32,
+      "denominator": 736,
+      "witness_numerators": [],
+      "status": "grid_blocked_not_counterexample"
+    },
+    {
+      "prime": 23,
+      "level": 64,
+      "denominator": 1472,
+      "witness_numerators": [],
+      "status": "grid_blocked_not_counterexample"
+    },
+    {
+      "prime": 23,
+      "level": 128,
+      "denominator": 2944,
+      "witness_numerators": [],
+      "status": "grid_blocked_not_counterexample"
+    },
+    {
+      "prime": 23,
+      "level": 256,
+      "denominator": 5888,
+      "witness_numerators": [],
+      "status": "grid_blocked_not_counterexample"
+    },
+    {
+      "prime": 23,
+      "level": 20,
+      "denominator": 460,
+      "witness_numerators": [
+        23,
+        69,
+        161,
+        207,
+        253,
+        299,
+        391,
+        437
+      ],
+      "status": "grid_witness_found"
+    }
+  ],
+  "naive_lift_counts": {
+    "level20": 5242880000000000000000000,
+    "level4_plus_level5": 19348364235069
+  },
+  "lifting_warning": "separate enumeration is still huge; CRT join can also be huge"
+}
