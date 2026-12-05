@@ -1,0 +1,62 @@
+{
+  "rows": [
+    {
+      "q": 31,
+      "list_size": 1,
+      "full": {
+        "status": "COMPLETE",
+        "nodes": 16,
+        "knownPrunes": 1,
+        "deadPrunes": 0,
+        "missing": null
+      },
+      "removed_mask": "32767",
+      "mutated": {
+        "status": "MISSING",
+        "nodes": 16,
+        "knownPrunes": 0,
+        "deadPrunes": 0,
+        "missing": "32767"
+      }
+    },
+    {
+      "q": 37,
+      "list_size": 1,
+      "full": {
+        "status": "COMPLETE",
+        "nodes": 19,
+        "knownPrunes": 1,
+        "deadPrunes": 0,
+        "missing": null
+      },
+      "removed_mask": "262143",
+      "mutated": {
+        "status": "MISSING",
+        "nodes": 19,
+        "knownPrunes": 0,
+        "deadPrunes": 0,
+        "missing": "262143"
+      }
+    },
+    {
+      "q": 53,
+      "list_size": 1497,
+      "full": {
+        "status": "COMPLETE",
+        "nodes": 10785,
+        "knownPrunes": 5060,
+        "deadPrunes": 0,
+        "missing": null
+      },
+      "removed_mask": "16899961",
+      "mutated": {
+        "status": "MISSING",
+        "nodes": 22,
+        "knownPrunes": 4,
+        "deadPrunes": 0,
+        "missing": "16899961"
+      }
+    }
+  ],
+  "scope": "Completeness verification of independently generated small-q cover lists only, not upstream H5 or full prime gates"
+}
