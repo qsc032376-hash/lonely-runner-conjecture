@@ -1,0 +1,84 @@
+{
+  "LRC19": {
+    "original_cutoff": 79996,
+    "original_descent": {
+      "b": "10019/95000",
+      "T": "1/6000",
+      "finite_cutoffs": [
+        1,
+        2,
+        4,
+        6,
+        10,
+        16,
+        26,
+        51,
+        177
+      ],
+      "max_orders": [
+        1,
+        2,
+        3,
+        4,
+        10,
+        12,
+        21,
+        48,
+        171
+      ],
+      "pair_gcd_bound": 496419840,
+      "orders_tested": 284
+    },
+    "critical_descent": {
+      "b": "2/19",
+      "T": "0",
+      "finite_cutoffs": [
+        1,
+        2,
+        4,
+        6,
+        10,
+        16,
+        26,
+        50,
+        171
+      ],
+      "max_orders": [
+        1,
+        2,
+        3,
+        4,
+        10,
+        12,
+        21,
+        48,
+        162
+      ],
+      "pair_gcd_bound": 470292480,
+      "orders_tested": 277
+    },
+    "ten_frequency_good_lower": "23509/1710000",
+    "merge_certificate": {
+      "D": 12298,
+      "N": 18,
+      "h": "659/3800000",
+      "cells": 31,
+      "mass_lower": "87593046341952296235199/4864000000000000000000",
+      "mass_approx": 18.008438803855324
+    }
+  },
+  "LRC20": {
+    "merge_certificate": {
+      "D": 745,
+      "N": 19,
+      "h": "23/10000",
+      "cells": 31,
+      "mass_lower": "244506034531133553193/12800000000000000000",
+      "mass_approx": 19.102033947744808
+    },
+    "unit_four_circuit_pair_sum_checks": 15
+  },
+  "status": "PASS",
+  "execution": "Observed local Python Fraction output summary; script reproduces all exact order sets.",
+  "scope": "Necessary conditions and new structural exclusions; no rank increase or full conjecture closure."
+}
