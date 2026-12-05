@@ -1,0 +1,47 @@
+{
+  "degree": 39996,
+  "actual_execution": "local Python Fraction; exact rational assertions passed",
+  "L_approx": 0.11789694166931432,
+  "H_approx": 0.10692906297513707,
+  "forest_gaps": [
+    -0.06179209314555166,
+    -0.047891504908890485,
+    -0.03399091667222932,
+    -0.02009032843556814,
+    -0.006189740198906967,
+    0.007710848037754205,
+    0.021611436274415377,
+    0.03551202451107655,
+    0.04941261274773773
+  ],
+  "triangle_cases": [
+    {
+      "component_size": 3,
+      "forest_edges": 2,
+      "high_support_outside": 6,
+      "gap": 0.0318206135633451
+    },
+    {
+      "component_size": 4,
+      "forest_edges": 3,
+      "high_support_outside": 5,
+      "gap": 0.03475261342741054
+    },
+    {
+      "component_size": 5,
+      "forest_edges": 4,
+      "high_support_outside": 4,
+      "gap": 0.037684613291475974
+    }
+  ],
+  "minimum_high_support_vertices_not_incident_by_forest_edges": [
+    6,
+    5,
+    4,
+    2,
+    1,
+    0
+  ],
+  "status": "PASS",
+  "scope": "Conditional rank-nine disjointness graph constraints only; no unrestricted rank-ten theorem or full LRC19."
+}
