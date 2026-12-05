@@ -1,0 +1,41 @@
+{
+  "D": 79996,
+  "b": "10019/95000",
+  "epsilon_approx": 0.00006470098036753436,
+  "triple_upper": "301141083/36100000000",
+  "parallel_correction": "-15209/95000",
+  "simple_correction": "20856/30875",
+  "pointwise_checks": 14,
+  "cases": [
+    {
+      "case": "rank4_girth3",
+      "dimension": 4,
+      "core_good_lower": "1714956667269/21434375000000",
+      "core_good_lower_approx": 0.08000964186121592,
+      "torus_good_lower_approx": 0.051231285617201056,
+      "kernel_gap_approx": 0.05110695257941132
+    },
+    {
+      "case": "rank3_parallel",
+      "dimension": 3,
+      "core_good_lower": "14496665414737/857375000000000",
+      "core_good_lower_approx": 0.016908197013835252,
+      "torus_good_lower_approx": 0.009684751005175062,
+      "kernel_gap_approx": 0.009608777193741458
+    },
+    {
+      "case": "rank3_simple",
+      "dimension": 3,
+      "core_good_lower": "386175138857/8573750000000",
+      "core_good_lower_approx": 0.045041567442134424,
+      "torus_good_lower_approx": 0.02579910591312217,
+      "kernel_gap_approx": 0.025704375357140468
+    }
+  ],
+  "remaining": [
+    1,
+    2
+  ],
+  "status": "PASS",
+  "scope": "Excludes remaining dimensions 3 and 4 conditional on pass10 structural theorem. Does not prove rank eleven."
+}
