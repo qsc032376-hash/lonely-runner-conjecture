@@ -1,0 +1,1332 @@
+{
+  "runners": 20,
+  "scope": "Necessary modular conditions on counterexamples with no speed divisible by q; not an unbounded proof",
+  "profiles": [
+    {
+      "q": 2,
+      "status": "DIVISOR_FORCED",
+      "reason": "empty bad edge"
+    },
+    {
+      "q": 3,
+      "status": "DIVISOR_FORCED",
+      "reason": "empty bad edge"
+    },
+    {
+      "q": 4,
+      "status": "DIVISOR_FORCED",
+      "reason": "empty bad edge"
+    },
+    {
+      "q": 5,
+      "status": "DIVISOR_FORCED",
+      "reason": "empty bad edge"
+    },
+    {
+      "q": 6,
+      "status": "DIVISOR_FORCED",
+      "reason": "empty bad edge"
+    },
+    {
+      "q": 7,
+      "status": "DIVISOR_FORCED",
+      "reason": "empty bad edge"
+    },
+    {
+      "q": 8,
+      "status": "DIVISOR_FORCED",
+      "reason": "empty bad edge"
+    },
+    {
+      "q": 9,
+      "status": "DIVISOR_FORCED",
+      "reason": "empty bad edge"
+    },
+    {
+      "q": 10,
+      "status": "DIVISOR_FORCED",
+      "reason": "empty bad edge"
+    },
+    {
+      "q": 11,
+      "status": "DIVISOR_FORCED",
+      "reason": "empty bad edge"
+    },
+    {
+      "q": 12,
+      "status": "DIVISOR_FORCED",
+      "reason": "empty bad edge"
+    },
+    {
+      "q": 13,
+      "status": "DIVISOR_FORCED",
+      "reason": "empty bad edge"
+    },
+    {
+      "q": 14,
+      "status": "DIVISOR_FORCED",
+      "reason": "empty bad edge"
+    },
+    {
+      "q": 15,
+      "status": "DIVISOR_FORCED",
+      "reason": "empty bad edge"
+    },
+    {
+      "q": 16,
+      "status": "DIVISOR_FORCED",
+      "reason": "empty bad edge"
+    },
+    {
+      "q": 17,
+      "status": "DIVISOR_FORCED",
+      "reason": "empty bad edge"
+    },
+    {
+      "q": 18,
+      "status": "DIVISOR_FORCED",
+      "reason": "empty bad edge"
+    },
+    {
+      "q": 19,
+      "status": "DIVISOR_FORCED",
+      "reason": "empty bad edge"
+    },
+    {
+      "q": 20,
+      "status": "DIVISOR_FORCED",
+      "reason": "empty bad edge"
+    },
+    {
+      "q": 21,
+      "status": "EXACT",
+      "lower": 8,
+      "upper": 8,
+      "nodes": 0,
+      "edges": 8,
+      "witness": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        10
+      ]
+    },
+    {
+      "q": 22,
+      "status": "EXACT",
+      "lower": 7,
+      "upper": 7,
+      "nodes": 0,
+      "edges": 7,
+      "witness": [
+        1,
+        2,
+        3,
+        5,
+        7,
+        9,
+        11
+      ]
+    },
+    {
+      "q": 23,
+      "status": "EXACT",
+      "lower": 11,
+      "upper": 11,
+      "nodes": 0,
+      "edges": 11,
+      "witness": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "q": 24,
+      "status": "EXACT",
+      "lower": 6,
+      "upper": 6,
+      "nodes": 0,
+      "edges": 6,
+      "witness": [
+        1,
+        5,
+        7,
+        8,
+        11,
+        12
+      ]
+    },
+    {
+      "q": 25,
+      "status": "EXACT",
+      "lower": 11,
+      "upper": 11,
+      "nodes": 0,
+      "edges": 11,
+      "witness": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12
+      ]
+    },
+    {
+      "q": 26,
+      "status": "EXACT",
+      "lower": 8,
+      "upper": 8,
+      "nodes": 0,
+      "edges": 8,
+      "witness": [
+        1,
+        2,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13
+      ]
+    },
+    {
+      "q": 27,
+      "status": "EXACT",
+      "lower": 10,
+      "upper": 10,
+      "nodes": 0,
+      "edges": 10,
+      "witness": [
+        1,
+        2,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13
+      ]
+    },
+    {
+      "q": 28,
+      "status": "EXACT",
+      "lower": 8,
+      "upper": 8,
+      "nodes": 0,
+      "edges": 8,
+      "witness": [
+        1,
+        3,
+        4,
+        5,
+        9,
+        11,
+        13,
+        14
+      ]
+    },
+    {
+      "q": 29,
+      "status": "EXACT",
+      "lower": 14,
+      "upper": 14,
+      "nodes": 0,
+      "edges": 14,
+      "witness": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    {
+      "q": 30,
+      "status": "EXACT",
+      "lower": 7,
+      "upper": 7,
+      "nodes": 0,
+      "edges": 7,
+      "witness": [
+        1,
+        6,
+        7,
+        10,
+        11,
+        13,
+        15
+      ]
+    },
+    {
+      "q": 31,
+      "status": "EXACT",
+      "lower": 15,
+      "upper": 15,
+      "nodes": 0,
+      "edges": 15,
+      "witness": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "q": 32,
+      "status": "EXACT",
+      "lower": 9,
+      "upper": 9,
+      "nodes": 0,
+      "edges": 9,
+      "witness": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        16
+      ]
+    },
+    {
+      "q": 33,
+      "status": "EXACT",
+      "lower": 12,
+      "upper": 12,
+      "nodes": 0,
+      "edges": 12,
+      "witness": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        10,
+        11,
+        13,
+        14,
+        16
+      ]
+    },
+    {
+      "q": 34,
+      "status": "EXACT",
+      "lower": 10,
+      "upper": 10,
+      "nodes": 0,
+      "edges": 10,
+      "witness": [
+        1,
+        2,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17
+      ]
+    },
+    {
+      "q": 35,
+      "status": "EXACT",
+      "lower": 14,
+      "upper": 14,
+      "nodes": 0,
+      "edges": 14,
+      "witness": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        13,
+        16,
+        17
+      ]
+    },
+    {
+      "q": 36,
+      "status": "EXACT",
+      "lower": 8,
+      "upper": 8,
+      "nodes": 0,
+      "edges": 8,
+      "witness": [
+        1,
+        5,
+        7,
+        11,
+        12,
+        13,
+        17,
+        18
+      ]
+    },
+    {
+      "q": 37,
+      "status": "EXACT",
+      "lower": 18,
+      "upper": 18,
+      "nodes": 0,
+      "edges": 18,
+      "witness": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ]
+    },
+    {
+      "q": 38,
+      "status": "EXACT",
+      "lower": 11,
+      "upper": 11,
+      "nodes": 0,
+      "edges": 11,
+      "witness": [
+        1,
+        2,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19
+      ]
+    },
+    {
+      "q": 39,
+      "status": "EXACT",
+      "lower": 14,
+      "upper": 14,
+      "nodes": 0,
+      "edges": 14,
+      "witness": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        10,
+        11,
+        13,
+        14,
+        16,
+        17,
+        19
+      ]
+    },
+    {
+      "q": 40,
+      "status": "EXACT",
+      "lower": 10,
+      "upper": 10,
+      "nodes": 0,
+      "edges": 10,
+      "witness": [
+        1,
+        3,
+        7,
+        8,
+        9,
+        11,
+        13,
+        17,
+        19,
+        20
+      ]
+    },
+    {
+      "q": 41,
+      "status": "EXACT",
+      "lower": 10,
+      "upper": 10,
+      "nodes": 23,
+      "edges": 20,
+      "witness": [
+        1,
+        3,
+        4,
+        7,
+        10,
+        11,
+        12,
+        13,
+        16,
+        18
+      ]
+    },
+    {
+      "q": 42,
+      "status": "EXACT",
+      "lower": 8,
+      "upper": 8,
+      "nodes": 13,
+      "edges": 14,
+      "witness": [
+        1,
+        5,
+        6,
+        11,
+        13,
+        14,
+        17,
+        19
+      ]
+    },
+    {
+      "q": 43,
+      "status": "EXACT",
+      "lower": 12,
+      "upper": 12,
+      "nodes": 555,
+      "edges": 21,
+      "witness": [
+        1,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    {
+      "q": 44,
+      "status": "EXACT",
+      "lower": 7,
+      "upper": 7,
+      "nodes": 0,
+      "edges": 17,
+      "witness": [
+        2,
+        4,
+        6,
+        10,
+        14,
+        18,
+        22
+      ]
+    },
+    {
+      "q": 45,
+      "status": "EXACT",
+      "lower": 8,
+      "upper": 8,
+      "nodes": 34,
+      "edges": 14,
+      "witness": [
+        1,
+        4,
+        9,
+        11,
+        14,
+        15,
+        16,
+        19
+      ]
+    },
+    {
+      "q": 46,
+      "status": "EXACT",
+      "lower": 11,
+      "upper": 11,
+      "nodes": 250,
+      "edges": 23,
+      "witness": [
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22
+      ]
+    },
+    {
+      "q": 47,
+      "status": "EXACT",
+      "lower": 12,
+      "upper": 12,
+      "nodes": 106,
+      "edges": 23,
+      "witness": [
+        1,
+        2,
+        3,
+        5,
+        8,
+        9,
+        11,
+        12,
+        13,
+        14,
+        15,
+        20
+      ]
+    },
+    {
+      "q": 48,
+      "status": "EXACT",
+      "lower": 6,
+      "upper": 6,
+      "nodes": 0,
+      "edges": 14,
+      "witness": [
+        2,
+        10,
+        14,
+        16,
+        22,
+        24
+      ]
+    },
+    {
+      "q": 49,
+      "status": "EXACT",
+      "lower": 12,
+      "upper": 12,
+      "nodes": 61,
+      "edges": 22,
+      "witness": [
+        1,
+        3,
+        4,
+        5,
+        7,
+        9,
+        10,
+        11,
+        12,
+        13,
+        15,
+        16
+      ]
+    },
+    {
+      "q": 50,
+      "status": "EXACT",
+      "lower": 11,
+      "upper": 11,
+      "nodes": 94,
+      "edges": 21,
+      "witness": [
+        1,
+        3,
+        7,
+        9,
+        10,
+        11,
+        13,
+        17,
+        19,
+        21,
+        23
+      ]
+    },
+    {
+      "q": 51,
+      "status": "EXACT",
+      "lower": 10,
+      "upper": 10,
+      "nodes": 26,
+      "edges": 18,
+      "witness": [
+        1,
+        3,
+        4,
+        7,
+        10,
+        11,
+        13,
+        16,
+        17,
+        23
+      ]
+    },
+    {
+      "q": 52,
+      "status": "EXACT",
+      "lower": 8,
+      "upper": 8,
+      "nodes": 0,
+      "edges": 20,
+      "witness": [
+        2,
+        4,
+        6,
+        10,
+        14,
+        18,
+        22,
+        26
+      ]
+    },
+    {
+      "q": 53,
+      "status": "EXACT",
+      "lower": 13,
+      "upper": 13,
+      "nodes": 33,
+      "edges": 26,
+      "witness": [
+        1,
+        4,
+        6,
+        7,
+        9,
+        10,
+        11,
+        13,
+        15,
+        16,
+        17,
+        24,
+        25
+      ]
+    },
+    {
+      "q": 54,
+      "status": "EXACT",
+      "lower": 10,
+      "upper": 10,
+      "nodes": 18,
+      "edges": 19,
+      "witness": [
+        1,
+        5,
+        7,
+        11,
+        13,
+        17,
+        18,
+        19,
+        23,
+        25
+      ]
+    },
+    {
+      "q": 55,
+      "status": "EXACT",
+      "lower": 12,
+      "upper": 12,
+      "nodes": 145,
+      "edges": 22,
+      "witness": [
+        1,
+        4,
+        5,
+        6,
+        9,
+        11,
+        14,
+        16,
+        19,
+        21,
+        24,
+        26
+      ]
+    },
+    {
+      "q": 56,
+      "status": "EXACT",
+      "lower": 8,
+      "upper": 8,
+      "nodes": 0,
+      "edges": 20,
+      "witness": [
+        2,
+        6,
+        8,
+        10,
+        18,
+        22,
+        26,
+        28
+      ]
+    },
+    {
+      "q": 57,
+      "status": "EXACT",
+      "lower": 12,
+      "upper": 12,
+      "nodes": 122,
+      "edges": 20,
+      "witness": [
+        1,
+        3,
+        4,
+        5,
+        7,
+        10,
+        11,
+        13,
+        14,
+        16,
+        17,
+        19
+      ]
+    },
+    {
+      "q": 58,
+      "status": "EXACT",
+      "lower": 14,
+      "upper": 14,
+      "nodes": 469,
+      "edges": 29,
+      "witness": [
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22,
+        24,
+        26,
+        28
+      ]
+    },
+    {
+      "q": 59,
+      "status": "EXACT",
+      "lower": 15,
+      "upper": 15,
+      "nodes": 329,
+      "edges": 29,
+      "witness": [
+        1,
+        3,
+        4,
+        5,
+        9,
+        10,
+        11,
+        12,
+        14,
+        15,
+        16,
+        17,
+        19,
+        23,
+        26
+      ]
+    },
+    {
+      "q": 60,
+      "status": "EXACT",
+      "lower": 7,
+      "upper": 7,
+      "nodes": 0,
+      "edges": 15,
+      "witness": [
+        2,
+        12,
+        14,
+        20,
+        22,
+        26,
+        30
+      ]
+    },
+    {
+      "q": 61,
+      "status": "EXACT",
+      "lower": 12,
+      "upper": 12,
+      "nodes": 8699,
+      "edges": 30,
+      "witness": [
+        1,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        16,
+        19,
+        26
+      ]
+    },
+    {
+      "q": 62,
+      "status": "EXACT",
+      "lower": 9,
+      "upper": 9,
+      "nodes": 193,
+      "edges": 31,
+      "witness": [
+        1,
+        4,
+        7,
+        9,
+        11,
+        13,
+        15,
+        19,
+        31
+      ]
+    },
+    {
+      "q": 63,
+      "status": "EXACT",
+      "lower": 8,
+      "upper": 8,
+      "nodes": 0,
+      "edges": 26,
+      "witness": [
+        3,
+        6,
+        9,
+        12,
+        15,
+        21,
+        24,
+        30
+      ]
+    },
+    {
+      "q": 64,
+      "status": "EXACT",
+      "lower": 9,
+      "upper": 9,
+      "nodes": 635,
+      "edges": 25,
+      "witness": [
+        1,
+        9,
+        10,
+        13,
+        14,
+        19,
+        23,
+        31,
+        32
+      ]
+    },
+    {
+      "q": 65,
+      "status": "EXACT",
+      "lower": 12,
+      "upper": 12,
+      "nodes": 6902,
+      "edges": 26,
+      "witness": [
+        1,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        13,
+        16,
+        23,
+        31
+      ]
+    },
+    {
+      "q": 66,
+      "status": "EXACT",
+      "lower": 7,
+      "upper": 7,
+      "nodes": 18,
+      "edges": 27,
+      "witness": [
+        3,
+        6,
+        9,
+        15,
+        21,
+        27,
+        33
+      ]
+    },
+    {
+      "q": 67,
+      "status": "EXACT",
+      "lower": 12,
+      "upper": 12,
+      "nodes": 3819,
+      "edges": 33,
+      "witness": [
+        1,
+        2,
+        5,
+        7,
+        9,
+        11,
+        12,
+        13,
+        16,
+        25,
+        29,
+        30
+      ]
+    },
+    {
+      "q": 68,
+      "status": "EXACT",
+      "lower": 10,
+      "upper": 10,
+      "nodes": 900,
+      "edges": 26,
+      "witness": [
+        1,
+        4,
+        6,
+        10,
+        13,
+        18,
+        21,
+        30,
+        33,
+        34
+      ]
+    },
+    {
+      "q": 69,
+      "status": "EXACT",
+      "lower": 11,
+      "upper": 11,
+      "nodes": 2173,
+      "edges": 34,
+      "witness": [
+        3,
+        6,
+        9,
+        12,
+        15,
+        18,
+        21,
+        24,
+        27,
+        30,
+        33
+      ]
+    },
+    {
+      "q": 70,
+      "status": "EXACT",
+      "lower": 9,
+      "upper": 9,
+      "nodes": 180,
+      "edges": 26,
+      "witness": [
+        1,
+        9,
+        10,
+        11,
+        14,
+        19,
+        29,
+        31,
+        35
+      ]
+    },
+    {
+      "q": 71,
+      "status": "EXACT",
+      "lower": 14,
+      "upper": 14,
+      "nodes": 62730,
+      "edges": 35,
+      "witness": [
+        1,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        11,
+        12,
+        13,
+        14,
+        17,
+        23,
+        30
+      ]
+    },
+    {
+      "q": 72,
+      "status": "EXACT",
+      "lower": 6,
+      "upper": 6,
+      "nodes": 0,
+      "edges": 25,
+      "witness": [
+        3,
+        15,
+        21,
+        24,
+        33,
+        36
+      ]
+    },
+    {
+      "q": 73,
+      "status": "BOUNDED",
+      "lower": 15,
+      "upper": 16,
+      "nodes": 300001,
+      "edges": 36,
+      "witness": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        19
+      ]
+    },
+    {
+      "q": 74,
+      "status": "EXACT",
+      "lower": 11,
+      "upper": 11,
+      "nodes": 1328,
+      "edges": 37,
+      "witness": [
+        1,
+        4,
+        7,
+        9,
+        11,
+        13,
+        15,
+        19,
+        23,
+        25,
+        37
+      ]
+    },
+    {
+      "q": 75,
+      "status": "EXACT",
+      "lower": 11,
+      "upper": 11,
+      "nodes": 1378,
+      "edges": 31,
+      "witness": [
+        3,
+        6,
+        9,
+        12,
+        15,
+        18,
+        21,
+        24,
+        27,
+        33,
+        36
+      ]
+    },
+    {
+      "q": 76,
+      "status": "EXACT",
+      "lower": 11,
+      "upper": 11,
+      "nodes": 803,
+      "edges": 29,
+      "witness": [
+        1,
+        4,
+        6,
+        11,
+        15,
+        17,
+        21,
+        23,
+        27,
+        37,
+        38
+      ]
+    },
+    {
+      "q": 77,
+      "status": "EXACT",
+      "lower": 12,
+      "upper": 12,
+      "nodes": 1024,
+      "edges": 32,
+      "witness": [
+        1,
+        6,
+        7,
+        8,
+        11,
+        13,
+        15,
+        20,
+        27,
+        29,
+        34,
+        36
+      ]
+    },
+    {
+      "q": 78,
+      "status": "EXACT",
+      "lower": 8,
+      "upper": 8,
+      "nodes": 18,
+      "edges": 32,
+      "witness": [
+        3,
+        6,
+        9,
+        15,
+        21,
+        27,
+        33,
+        39
+      ]
+    },
+    {
+      "q": 79,
+      "status": "EXACT",
+      "lower": 16,
+      "upper": 16,
+      "nodes": 256819,
+      "edges": 39,
+      "witness": [
+        1,
+        4,
+        5,
+        6,
+        10,
+        11,
+        13,
+        15,
+        16,
+        19,
+        21,
+        27,
+        28,
+        31,
+        35,
+        36
+      ]
+    },
+    {
+      "q": 80,
+      "status": "EXACT",
+      "lower": 10,
+      "upper": 10,
+      "nodes": 14,
+      "edges": 26,
+      "witness": [
+        1,
+        7,
+        9,
+        11,
+        13,
+        16,
+        17,
+        19,
+        20,
+        37
+      ]
+    }
+  ]
+}
