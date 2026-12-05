@@ -1,0 +1,21 @@
+# K18 independent audit, pass 2 (2026-12-05)
+
+## Level-one minimal covers of pure-tree primes
+Upstream pinned commit ce90a919f375cc6b2a72b9d4efe2ee3a8791472a, Level1Cover.lean and K18Sieve.lean. For K=18 and prime q, the vertices are folded nonzero residues 1..(q-1)/2. For each folded time a, E_a={r:19 min(ar mod q,q-ar mod q)<q}. A level-one witness-free tuple with no speed divisible by q must contain an inclusion-minimal hitting set of these edges. We enumerate every such set of size <=18 modulo multiplication by units.
+
+Completeness: every nonempty cover orbit has a representative containing 1 (multiply by the inverse of one member). At a partial selected set S and excluded set F, choose an unhit edge with fewest available vertices. Branch on each available vertex in order, excluding earlier choices in later branches. These branches partition all possible extensions according to their first selected vertex in that edge. If S already contains a vertex with no private edge (an edge meeting S only in that vertex), no minimal cover can extend S: additions cannot create a private edge for that vertex. If no edge remains unhit, the private-edge test proves minimality; if 18 vertices are already selected and an edge is unhit, no allowed extension exists. All bit masks use BigInt. Recover the full orbit by all (q-1)/2 folded unit multipliers; check each anchored member is present; count each orbit once. Node budget exhaustion explicitly marks PARTIAL.
+
+Reproduction: node scripts/audit_k18_level1.mjs. Actual complete census:
+q31: 1 cover/1 orbit (size 15); q37: 1/1 (size18); q53: 1497/60; q71: 554309/15839; q73: 746080/20755. Total 1301888 minimal covers, 36656 orbits, 1700201 nodes. Histograms and raw upper bounds for extending minimal covers to 18-element multisets are in results/audit-k18-level1.json. Those upper bounds count duplicates across covers and are not counts of unique multisets. Original author tree roots were not available for comparison. This is a fresh independent enumeration, not a reproduction of the full divisor tree. Zero of five full prime gates has been certified in this project.
+
+## Conditional product-bound baseline, independent of Silver's 609.3 claim
+Source: Jaan Allikvere, Fourteen and fifteen lonely runners, arXiv:2609.02604v2, Proposition 3.4, Lemmas 3.5-3.6 and Theorem 3.8, https://arxiv.org/html/2609.02604v2 . The theorem has a general n-variable statement; it assumes LRC(m) for all m<n. We use this published preprint's theorem, not an independently formalized proof of its lattice lemmas.
+
+Set B_r=[2r/((n+1)(n+1-r))]^2, c_r=B_r-B_(r-1), K_n=product c_r, A_n=K_n^(-1/2). For n=18,19 exact fraction comparisons verify c_(r+1)/c_r>4/3 for every adjacent pair. In Allikvere's shape notation u_i=v_i/max(v), q(u)=1+2u-u^2, a(u)=q(u)/u^(2/n), w(u)=u^2/q(u), H=(sum w(u_i))*product a(u_i), R=n/sqrt(H). Since some u_i=1, w(1)=1/2 and a(1)=2, any uniform lower bound a(u)>3/2 gives H>(3/2)^(n-1).
+
+To certify this bound use D=10000, partition (0,1] into intervals [i/D,(i+1)/D]. Since q increases and u<=upper endpoint, the exact sufficient inequality on every interval is (2*(D^2+2iD-i^2))^n D^2 > (3D^2)^n (i+1)^2. All 10000 inequalities pass for each n. Then Theorem 3.8 yields P^2 < K_n^(-n)*(2/3)^(n(n-1)). An exact integer comparison with (271828/100000)^(2C), which is strictly below e^(2C) (Taylor lower bound on e), proves log P<C. Results: n=18, C=799 (approx bound 798.4725186); n=19, C=914 (approx bound 913.4528444). Both are conditional on lower LRC cases and the cited theorem. Reproduce: node scripts/audit_flag_bound.mjs.
+
+For 19 total runners, this independent baseline is too weak to close Silver's ledger (615.293767). It does not validate or contradict the tighter 609.3 ceiling. For 20 runners it supplies a much smaller conditional bound than our original AM-GM bound ~1738.54, but does not supply the necessary prime gates. No new divisibility gate is claimed.
+
+## Remaining blockers
+Need original full tree/census artifacts and product-bound derivations including relation-cell determinant caps to verify Silver's 609.3 bound. H5, smaller-runner dependencies, fresh Lean build and exact tree-leaf check remain outstanding. The independent level-one enumeration can now serve as a root-coverage reference for these five primes. No 19- or 20-runner full proof certified.
