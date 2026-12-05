@@ -1,0 +1,45 @@
+{
+  "rows": [
+    {
+      "Q": "220",
+      "lower_bound": "4",
+      "explicit_witness": "1/19",
+      "status": "PASS",
+      "time": "261/4960",
+      "jumps": 12
+    },
+    {
+      "Q": "600",
+      "lower_bound": "8",
+      "explicit_witness": "1/19",
+      "status": "PASS",
+      "time": "661/12560",
+      "jumps": 30
+    },
+    {
+      "Q": "4020",
+      "lower_bound": "42",
+      "explicit_witness": "1/19",
+      "status": "PASS",
+      "time": "4241/80960",
+      "jumps": 174
+    },
+    {
+      "Q": "38220",
+      "lower_bound": "384",
+      "explicit_witness": "1/19",
+      "status": "PASS",
+      "time": "40081/764960",
+      "jumps": 1650
+    },
+    {
+      "Q": "380220",
+      "lower_bound": "3804",
+      "explicit_witness": "1/19",
+      "status": "PASS",
+      "time": "398361/7604960",
+      "jumps": 16302
+    }
+  ],
+  "scope": "Lower bound for original monotone jump algorithm only; all fixtures have a simple witness at 1/19"
+}
