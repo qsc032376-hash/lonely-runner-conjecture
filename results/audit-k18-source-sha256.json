@@ -1,0 +1,206 @@
+{
+  "upstream": "ce90a919f375cc6b2a72b9d4efe2ee3a8791472a",
+  "files": 28,
+  "matched": 28,
+  "bytes": 1009966,
+  "method": "Observed hashes from four completed batches of seven base64 source-byte fetches, independently recomputed in JS; SHA-256 abc known-answer test passed. The local reproduction script uses Node crypto.",
+  "rows": [
+    {
+      "path": "lean/AxiomAuditK18.lean",
+      "expected": "4ed2ba40d2687357229109da00102bac40767f271382671f7ebb780cac852a1a",
+      "actual": "4ed2ba40d2687357229109da00102bac40767f271382671f7ebb780cac852a1a",
+      "bytes": 4771,
+      "match": true
+    },
+    {
+      "path": "lean/LonelyRunner/BoundedBeyond2K.lean",
+      "expected": "4779858510c5f1ceda7b2ad0c2794a5450152975fcdd0d2afb4155483099bfc5",
+      "actual": "4779858510c5f1ceda7b2ad0c2794a5450152975fcdd0d2afb4155483099bfc5",
+      "bytes": 91615,
+      "match": true
+    },
+    {
+      "path": "lean/LonelyRunner/BoundedLRC.lean",
+      "expected": "59ef2ac0d2e19250804959b05041e7bd92d5f02f757d6ef4d4ba2d1818eb3bc9",
+      "actual": "59ef2ac0d2e19250804959b05041e7bd92d5f02f757d6ef4d4ba2d1818eb3bc9",
+      "bytes": 27679,
+      "match": true
+    },
+    {
+      "path": "lean/LonelyRunner/CertCheckers.lean",
+      "expected": "584fde196e2c4de2bc00418e9a48a9652a0d42e2d8498d8e0ec7bda0c4a6141a",
+      "actual": "584fde196e2c4de2bc00418e9a48a9652a0d42e2d8498d8e0ec7bda0c4a6141a",
+      "bytes": 83219,
+      "match": true
+    },
+    {
+      "path": "lean/LonelyRunner/Criterion.lean",
+      "expected": "e8f29404f4ea137855efc7d62f4478ddba191907244c870f89357748442aa9fb",
+      "actual": "e8f29404f4ea137855efc7d62f4478ddba191907244c870f89357748442aa9fb",
+      "bytes": 21079,
+      "match": true
+    },
+    {
+      "path": "lean/LonelyRunner/Defs.lean",
+      "expected": "68b0409d37f25b3b7a4e1b7007087ed5834ff58cc9f124fb7e41ac4806e47b0f",
+      "actual": "68b0409d37f25b3b7a4e1b7007087ed5834ff58cc9f124fb7e41ac4806e47b0f",
+      "bytes": 3122,
+      "match": true
+    },
+    {
+      "path": "lean/LonelyRunner/DyadicCriticalSplit.lean",
+      "expected": "b396be17d7832ad240914360b63abd2eed57dacbf7ba3af60554cef67152ed5c",
+      "actual": "b396be17d7832ad240914360b63abd2eed57dacbf7ba3af60554cef67152ed5c",
+      "bytes": 167955,
+      "match": true
+    },
+    {
+      "path": "lean/LonelyRunner/DyadicHorn.lean",
+      "expected": "f581bee8ef5d61490ee27ec19da2f4d68eb45207f040e733d58a631c4488ed82",
+      "actual": "f581bee8ef5d61490ee27ec19da2f4d68eb45207f040e733d58a631c4488ed82",
+      "bytes": 96062,
+      "match": true
+    },
+    {
+      "path": "lean/LonelyRunner/ForcedDivisors.lean",
+      "expected": "2bf8d29b51a7abeb24fcb7a11ef8cea152df29424709f1d170c6b0ab9c472ee7",
+      "actual": "2bf8d29b51a7abeb24fcb7a11ef8cea152df29424709f1d170c6b0ab9c472ee7",
+      "bytes": 10827,
+      "match": true
+    },
+    {
+      "path": "lean/LonelyRunner/Glue.lean",
+      "expected": "c6b6cbd4dba8a5f25b76e9dbeac74980ba0c6684c67db6c4a7c91291a3499aff",
+      "actual": "c6b6cbd4dba8a5f25b76e9dbeac74980ba0c6684c67db6c4a7c91291a3499aff",
+      "bytes": 6439,
+      "match": true
+    },
+    {
+      "path": "lean/LonelyRunner/GlueNumerics.lean",
+      "expected": "0f8da696ff8301fbcb0198edaaede2a3adb8fd5c3b11cdd42013f5c695636a97",
+      "actual": "0f8da696ff8301fbcb0198edaaede2a3adb8fd5c3b11cdd42013f5c695636a97",
+      "bytes": 9643,
+      "match": true
+    },
+    {
+      "path": "lean/LonelyRunner/K18Numerics.lean",
+      "expected": "e369f033e754df8102378a5a0c611dcec45acb678a9a286d7e2917dfb57fa59d",
+      "actual": "e369f033e754df8102378a5a0c611dcec45acb678a9a286d7e2917dfb57fa59d",
+      "bytes": 15266,
+      "match": true
+    },
+    {
+      "path": "lean/LonelyRunner/K18Sieve.lean",
+      "expected": "d23171351bd87b2ea8e59d6900d9ec4a3dd52086eb026460d1691bc94515fc50",
+      "actual": "d23171351bd87b2ea8e59d6900d9ec4a3dd52086eb026460d1691bc94515fc50",
+      "bytes": 21913,
+      "match": true
+    },
+    {
+      "path": "lean/LonelyRunner/LedgerK18.lean",
+      "expected": "fa18fdfa996bc3b08f3a107009d7d4dc50b138037087c117d774b24fa6c673b1",
+      "actual": "fa18fdfa996bc3b08f3a107009d7d4dc50b138037087c117d774b24fa6c673b1",
+      "bytes": 13676,
+      "match": true
+    },
+    {
+      "path": "lean/LonelyRunner/Lemma11.lean",
+      "expected": "21dccbcdd034a5b2b30f2d185055f85ccc9dd8d78afc776ee22771227cfd3e3b",
+      "actual": "21dccbcdd034a5b2b30f2d185055f85ccc9dd8d78afc776ee22771227cfd3e3b",
+      "bytes": 19042,
+      "match": true
+    },
+    {
+      "path": "lean/LonelyRunner/Level1Cover.lean",
+      "expected": "658b5cfba3b95f2a9f5fe126531b512b63ce63b2554507ffb8c6f4676a8a6800",
+      "actual": "658b5cfba3b95f2a9f5fe126531b512b63ce63b2554507ffb8c6f4676a8a6800",
+      "bytes": 56868,
+      "match": true
+    },
+    {
+      "path": "lean/LonelyRunner/PrimeTwoLayer.lean",
+      "expected": "bf9a005e0920849740eb1e61426420d6611169b57b925274aaa0a08817c3a633",
+      "actual": "bf9a005e0920849740eb1e61426420d6611169b57b925274aaa0a08817c3a633",
+      "bytes": 30979,
+      "match": true
+    },
+    {
+      "path": "lean/LonelyRunner/ProductionNumerics.lean",
+      "expected": "73c571d3ffd6724fb868adc51ef7d39005f050c1ff1e75e75bd47f4e03ce89ea",
+      "actual": "73c571d3ffd6724fb868adc51ef7d39005f050c1ff1e75e75bd47f4e03ce89ea",
+      "bytes": 11838,
+      "match": true
+    },
+    {
+      "path": "lean/LonelyRunner/ProductionRoutes.lean",
+      "expected": "a2de848e3e880ff96cf2ca9dacd3724b62898eb228218d5a14fc521529634c77",
+      "actual": "a2de848e3e880ff96cf2ca9dacd3724b62898eb228218d5a14fc521529634c77",
+      "bytes": 135419,
+      "match": true
+    },
+    {
+      "path": "lean/LonelyRunner/Search.lean",
+      "expected": "8c699cef7a966aa6090bd6358435f2abc3d34b2425b6d863d219ebffefc32300",
+      "actual": "8c699cef7a966aa6090bd6358435f2abc3d34b2425b6d863d219ebffefc32300",
+      "bytes": 19691,
+      "match": true
+    },
+    {
+      "path": "lean/LonelyRunner/Shift.lean",
+      "expected": "2beb19003c3328003b4e2e97781b2b3c02420158e16758f663684896c1616d0f",
+      "actual": "2beb19003c3328003b4e2e97781b2b3c02420158e16758f663684896c1616d0f",
+      "bytes": 13819,
+      "match": true
+    },
+    {
+      "path": "lean/LonelyRunner/SmallLRC.lean",
+      "expected": "b5e7d65274ed5fac09bcaf98b79c635c13cde77b92905d94455a10b148a4fb10",
+      "actual": "b5e7d65274ed5fac09bcaf98b79c635c13cde77b92905d94455a10b148a4fb10",
+      "bytes": 32753,
+      "match": true
+    },
+    {
+      "path": "lean/LonelyRunner/Tight.lean",
+      "expected": "28addbc8929be28ededbe9bc0850b1359d8d8c2acdea7ed9bbefe3f2d0ad3ecf",
+      "actual": "28addbc8929be28ededbe9bc0850b1359d8d8c2acdea7ed9bbefe3f2d0ad3ecf",
+      "bytes": 39271,
+      "match": true
+    },
+    {
+      "path": "lean/LonelyRunner/TopSum.lean",
+      "expected": "30329bd91f28883c0e5addc8ff5cdd7b3d2b5a634b513479fb8cec13a223b067",
+      "actual": "30329bd91f28883c0e5addc8ff5cdd7b3d2b5a634b513479fb8cec13a223b067",
+      "bytes": 3697,
+      "match": true
+    },
+    {
+      "path": "lean/LonelyRunner/UpTo15/Level1Bridge.lean",
+      "expected": "28ea074979e41aa23e2187b57fa2a6872a195afe40e79b39e6b2262ccba37275",
+      "actual": "28ea074979e41aa23e2187b57fa2a6872a195afe40e79b39e6b2262ccba37275",
+      "bytes": 41771,
+      "match": true
+    },
+    {
+      "path": "lean/LonelyRunner/UpTo15/TightPrime.lean",
+      "expected": "054b936bea09aa2e2d676f51fd6b7bb38241785f1c829afd49a71ec7c82cabda",
+      "actual": "054b936bea09aa2e2d676f51fd6b7bb38241785f1c829afd49a71ec7c82cabda",
+      "bytes": 25921,
+      "match": true
+    },
+    {
+      "path": "lean/LonelyRunner/Waste.lean",
+      "expected": "5ee5bf7dbc1126d4cd4b8934f887c10dcad8c5a31435e634898b5f378b4d043f",
+      "actual": "5ee5bf7dbc1126d4cd4b8934f887c10dcad8c5a31435e634898b5f378b4d043f",
+      "bytes": 4508,
+      "match": true
+    },
+    {
+      "path": "lean/LonelyRunnerK18.lean",
+      "expected": "78fc0af2cfa30fbcfe64bf7a1c80b2e48e83f831e37fda459ef813bd9ec8f556",
+      "actual": "78fc0af2cfa30fbcfe64bf7a1c80b2e48e83f831e37fda459ef813bd9ec8f556",
+      "bytes": 1123,
+      "match": true
+    }
+  ],
+  "scope": "Source integrity only; no Lean build or certificate replay"
+}
