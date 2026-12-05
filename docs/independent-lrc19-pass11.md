@@ -1,0 +1,28 @@
+# Independent LRC-19 pass 11 — exclusion of three- and four-dimensional nullity-ten cores
+Date 2026-12-05. Sicheng theory track only. No lower-LRC or Silver production hypotheses. No claim of originality or completed LRC19.
+
+## Theorem
+Let v consist of 18 distinct positive integer speeds, D=79996, W the rational span of integer relations a dot v=0 with infinity norm <=D. If v is a counterexample at distance 1/19 and dim W=10, the previous pass10 theorem and the estimates below imply a single connected core of nullity ten, dimension d in {1,2}, and 8-d coloops. Every proper flat of the core has nullity <=1. We eliminate all remaining d=3,4 cases of pass10; this is not a rank-eleven theorem.
+
+## Constants and overlap lemma
+Use the pass8/9 kernel and transfer at beta=1/19+2/20000, b=2 beta=10019/95000, eps~6.47009803675e-5. A good set of core measure P times the independent coloop factor (1-b)^(8-d) gives an orbit kernel integral at least (1-eps)^18 P (1-b)^(8-d), contradicting the counterexample if this exceeds eps.
+
+Every circuit of size three in a simple character configuration has bad triple probability at most T=3b^2/4. If the primitive relation has maximum absolute coefficient >=2, pass9 gives the stronger b^2/2 by conditioning on two independent character values. Otherwise signs can be changed without changing bad events, and the third character is the sum of the other two up to sign. The other two characters are uniform on the two-torus. On their bad square [-b/2,b/2]^2, there is no wrapping (b<1/6), and the strip |x+y|<b/2 cuts off two triangles of combined area b^2/4. Thus triple intersection equals 3b^2/4. This argument also holds for a three-circuit inside a nonsimple larger matroid, since its own characters are pairwise independent. Independent triples have probability b^3. Write B3(N)=1-Nb+binom(N,2)b^2-binom(N,3)b^3.
+
+## d=4, girth 3
+Pass10 excludes other d=4 girths. Distinct three-circuits must be disjoint. Indeed if they intersect, their union has at most five elements and contains two independent relations, hence rank at most three; it is nonspanning, contrary to the proper-flat property. So at most floor(14/3)=4 three-circuits. All pairs independent. Third-order Bonferroni gives P>=B3(14)-4(T-b^3). Exact lower bound 1714956667269/21434375000000 (~0.08000964). The kernel gap after four coloop factors is ~0.05110695.
+
+## d=3 with a parallel pair
+There is exactly one parallel pair: two distinct parallel circuits would have union of size <=4 and rank <=2, contrary to the proper-flat property. A three-circuit cannot meet either endpoint of this pair, because the union of the two circuits would have size <=4 and rank <=2. Every three-set containing the parallel pair has its third character independent of their rank-one span, hence its bad probability is b times the pair bad probability P2. All remaining triples are independent or three-circuits wholly among the eleven other characters. Their pairs cannot be reused in distinct three-circuits: the rank-two flat of such a pair would contain four elements, violating the proper-flat property. Hence at most floor(binom(11,2)/3)=18 such circuits.
+
+Group the second- and third-order deviations of the parallel pair from the independent baseline. Its contribution to the third-order Bonferroni expression is (1-11b)(P2-b^2). Since 1-11b<0 and P2<=b, we have P>=B3(13)+(1-11b)(b-b^2)-18(T-b^3). Exact lower bound 14496665414737/857375000000000 (~0.01690820). Kernel gap after five coloop factors ~0.00960878. This grouped correction replaces an exploratory idea of deleting one parallel endpoint: deletion alone does not eliminate three-circuits.
+
+## d=3, simple
+All pairs independent. Every rank-two flat contains at most three characters, so the number t of three-circuits is <=floor(binom(13,2)/3)=26. Any four-set contains at most one three-circuit, because two three-circuits in a four-set would share two elements and give a rank-two flat of size four. A fourth character outside a three-circuit is independent of its rank-two span. Therefore, denoting the bad probabilities of the three-circuits by P_C, the fourth intersection sum satisfies S4 >= (N-3)b sum_C P_C: all the indicated four-sets are distinct, and each probability is b P_C by Haar factorization.
+
+For arbitrary N events, define Sj as the sum of probabilities of intersections of j distinct events. For a point contained in l events, 1-l+binom(l,2)-binom(l,3)=-binom(l-1,3) if l>=1, with binomial zero when l-1<3. For l>=4, binom(l-1,3)=(4/l)binom(l,4)>=(4/N)binom(l,4). At l=0 the expression equals 1. Thus the pointwise inequality and integration give
+P_good >= 1-S1+S2-S3+(4/N)S4.
+For this core N=13, c=1-4(N-3)b/N=20856/30875>0. The resulting lower bound is B3(N)+t b^3-c sum_C P_C >= B3(N)-26(c T-b^3), since c T>b^3. Exact lower bound 386175138857/8573750000000 (~0.04504157). Kernel gap after five coloop factors ~0.02570438. No external orchard-problem estimate is assumed, only the elementary 26-circuit bound.
+
+## Reproduction and scope
+Actually executed the included Python Fraction program in the local container, all three exact strict gaps and all fourteen pointwise checks passed. See results/independent-lrc19-rank10-lowdim.json. Run python3 scripts/independent_lrc19_rank10_lowdim.py. All analytic dependencies remain explicit; no Lean verification. The two remaining cases are an eleven-character rank-one core (seven coloops) or a twelve-character rank-two core (six coloops), the latter allowing parallel classes of size at most two by the proper-flat property. They are not excluded. The unconditional relation-rank lower bound remains ten, and a global primitive speed or product bound is not yet established. Youyang's prime-sieve work is untouched.
