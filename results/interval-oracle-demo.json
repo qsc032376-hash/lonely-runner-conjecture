@@ -1,0 +1,6 @@
+{
+  "random_positive_cases": 100,
+  "tight_isolated_witnesses": 8,
+  "artificial_negative_control": "PASS",
+  "scope": "Independent interval intersection on bounded test fixtures; no general proof"
+}
