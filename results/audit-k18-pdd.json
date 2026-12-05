@@ -1,0 +1,134 @@
+{
+  "upstream": "ce90a919f375cc6b2a72b9d4efe2ee3a8791472a",
+  "checked_exponent_pairs": 4626,
+  "residual": [
+    {
+      "k": 1,
+      "D_residual": "232792560"
+    },
+    {
+      "k": 2,
+      "D_residual": "19399380"
+    },
+    {
+      "k": 3,
+      "D_residual": "19399380"
+    },
+    {
+      "k": 4,
+      "D_residual": "9699690"
+    },
+    {
+      "k": 5,
+      "D_residual": "9699690"
+    },
+    {
+      "k": 6,
+      "D_residual": "9699690"
+    },
+    {
+      "k": 7,
+      "D_residual": "9699690"
+    },
+    {
+      "k": 8,
+      "D_residual": "9699690"
+    },
+    {
+      "k": 9,
+      "D_residual": "9699690"
+    },
+    {
+      "k": 10,
+      "D_residual": "9699690"
+    },
+    {
+      "k": 11,
+      "D_residual": "9699690"
+    },
+    {
+      "k": 12,
+      "D_residual": "9699690"
+    },
+    {
+      "k": 13,
+      "D_residual": "9699690"
+    },
+    {
+      "k": 14,
+      "D_residual": "9699690"
+    },
+    {
+      "k": 15,
+      "D_residual": "9699690"
+    },
+    {
+      "k": 16,
+      "D_residual": "9699690"
+    },
+    {
+      "k": 17,
+      "D_residual": "9699690"
+    },
+    {
+      "k": 18,
+      "D_residual": "9699690"
+    }
+  ],
+  "accelerated_metadata": {
+    "rows": [
+      {
+        "q": 313,
+        "hash_strings_match": true,
+        "rowsK": "8835770270",
+        "rowsKm1": "11875709",
+        "method": "byte-cmp",
+        "reported_status": "PASS"
+      },
+      {
+        "q": 317,
+        "hash_strings_match": true,
+        "rowsK": "3821577753",
+        "rowsKm1": "5186456",
+        "method": "byte-cmp",
+        "reported_status": "PASS"
+      },
+      {
+        "q": 331,
+        "hash_strings_match": true,
+        "rowsK": "1655384759",
+        "rowsKm1": "1383656",
+        "method": "rederived-plus-serial-crosscheck",
+        "reported_status": "PASS"
+      },
+      {
+        "q": 347,
+        "hash_strings_match": true,
+        "rowsK": "5387978349",
+        "rowsKm1": "3352495",
+        "method": "byte-cmp",
+        "reported_status": "PASS"
+      },
+      {
+        "q": 349,
+        "hash_strings_match": true,
+        "rowsK": "5295404346",
+        "rowsKm1": "3881857",
+        "method": "byte-cmp",
+        "reported_status": "PASS"
+      },
+      {
+        "q": 383,
+        "hash_strings_match": true,
+        "rowsK": "3610825006",
+        "rowsKm1": "1784924",
+        "method": "rederived-plus-serial-crosscheck",
+        "reported_status": "PASS"
+      }
+    ],
+    "rowsK": "28606940483",
+    "rowsKm1": "27465097",
+    "total_rows": "28634405580"
+  },
+  "scope": "Independent exponent arithmetic and metadata consistency only; no certificate bytes checked"
+}
