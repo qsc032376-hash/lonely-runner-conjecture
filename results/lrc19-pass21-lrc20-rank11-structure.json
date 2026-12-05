@@ -1,0 +1,30 @@
+{
+  "LRC19": {
+    "cutoff": "364332201282260012158156799872",
+    "grid_slot_regression_checks": 10450,
+    "small_frequency_slot_checks": 990,
+    "necessary_max_number_below_unique_19_multiple": 2,
+    "scope": "Conditional residual rank-one core at rank ten at D19; previous pass20 premises"
+  },
+  "LRC20": {
+    "D": 745,
+    "b": "523/5000",
+    "h": "23/10000",
+    "mass_lower": "244506034531133553193/12800000000000000000",
+    "mass_lower_approx": 19.102033947744808,
+    "previous_mass_lower_approx": 18.840294507037843,
+    "five_circuit_factor": "115/192",
+    "bounds": {
+      "d3_girth_ge4": "3583358053/31250000000",
+      "d4_girth_ge4": "1477479303/25000000000",
+      "d5_girth_ge5": "222269209794768763/1875000000000000000",
+      "d6_girth_ge5": "774940913629251031/9375000000000000000",
+      "d7_girth_ge5": "137248720149621383/3125000000000000000",
+      "d8_girth_ge5": "46293524119989827/37500000000000000000"
+    },
+    "min_bound_approx": 0.001234493976533062,
+    "rank_lower_bound": 11,
+    "rank11_core": "one connected nullity-eleven core, proper flat nullity <=2; d=1,2 or d=3,4 with girth<=3 or d=5..8 with girth<=4"
+  },
+  "status": "PASS"
+}
