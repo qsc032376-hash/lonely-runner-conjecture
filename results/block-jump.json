@@ -1,0 +1,96 @@
+{
+  "rows": [
+    {
+      "Q": "220",
+      "baseline": {
+        "status": "PASS",
+        "time": "261/4960",
+        "jumps": 12,
+        "blocks": 0
+      },
+      "compressed": {
+        "status": "PASS",
+        "time": "261/4960",
+        "jumps": 3,
+        "blocks": 2
+      }
+    },
+    {
+      "Q": "600",
+      "baseline": {
+        "status": "PASS",
+        "time": "661/12560",
+        "jumps": 30,
+        "blocks": 0
+      },
+      "compressed": {
+        "status": "PASS",
+        "time": "661/12560",
+        "jumps": 4,
+        "blocks": 2
+      }
+    },
+    {
+      "Q": "4020",
+      "baseline": {
+        "status": "PASS",
+        "time": "4241/80960",
+        "jumps": 174,
+        "blocks": 0
+      },
+      "compressed": {
+        "status": "PASS",
+        "time": "4241/80960",
+        "jumps": 3,
+        "blocks": 2
+      }
+    },
+    {
+      "Q": "38220",
+      "baseline": {
+        "status": "PASS",
+        "time": "40081/764960",
+        "jumps": 1650,
+        "blocks": 0
+      },
+      "compressed": {
+        "status": "PASS",
+        "time": "40081/764960",
+        "jumps": 13,
+        "blocks": 2
+      }
+    },
+    {
+      "Q": "380220",
+      "baseline": {
+        "status": "PASS",
+        "time": "398361/7604960",
+        "jumps": 16302,
+        "blocks": 0
+      },
+      "compressed": {
+        "status": "PASS",
+        "time": "398361/7604960",
+        "jumps": 7,
+        "blocks": 2
+      }
+    },
+    {
+      "Q": "38000000000000000000220",
+      "baseline": {
+        "status": "UNKNOWN",
+        "jumps": 250000,
+        "blocks": 0
+      },
+      "compressed": {
+        "status": "PASS",
+        "time": "39809523809523809524081/760000000000000000004960",
+        "jumps": 13,
+        "blocks": 2
+      }
+    }
+  ],
+  "differential_cases": 1275,
+  "empty_cases": 241,
+  "scope": "Algorithm tests only; no unbounded LRC proof"
+}
