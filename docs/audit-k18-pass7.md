@@ -1,0 +1,18 @@
+# K18 audit pass 7 — source integrity and exact cover-list completeness
+
+Pinned upstream ce90a919f375cc6b2a72b9d4efe2ee3a8791472a. Date 2026-12-05.
+
+## Source bytes
+All 28 listed Lean files were fetched in base64 from the pinned Git commit, decoded to bytes, and independently hashed with a JavaScript SHA-256 implementation (known-answer abc test passed). Four batches of seven succeeded after an initial all-in-one tool call exceeded its call limit. Every computed digest matched the SHA256 manifest, total 1009966 bytes. See results/audit-k18-source-sha256.json. The local reproducibility script scripts/audit_k18_source_sha.mjs uses Node's standard crypto and accepts the root of a local checkout. The matching hashes confirm the bytes, not theorem validity, compilation or completeness of unprovided certificates.
+
+## H5 completeness verifier
+Let E be the family of bad-residue edges, and L a proposed list of all inclusion-minimal covers of size <=K. First verify that each member of L hits all edges, is within size bound, and has a private edge for every selected vertex. Reject duplicate entries. L is complete iff no set S of size <=K hits all edges while containing no member of L. Indeed any omitted minimal cover itself satisfies these conditions, because distinct minimal covers are incomparable. Conversely, such an S contains a minimal cover of size <=K, necessarily omitted from L.
+
+The independent search picks an uncovered edge and branches on its available vertices, excluding earlier choices from later branches, thereby partitioning extensions. If the partial set contains a listed cover, every extension contains that cover and the branch may be discarded. An uncovered edge with no available candidate or the size bound also rules out an extension. Reaching a cover without a listed subset produces a concrete missing-cover countercertificate (not necessarily minimal in general). Exhaustion without such a set proves completeness. Budget exhaustion returns UNKNOWN. The generator uses a separate memoized branch procedure, while the checker uses forbidden-choice branching and known-cover pruning; both share the exact edge representation. No formal verification of either program is claimed.
+
+Actual test: q31,37,53 with K=18, lists of 1,1,1497 covers, respectively. All complete, verifier nodes 16,19,10785. Deliberately deleting one minimal cover from each list gave MISSING and recovered the removed mask in 16,19,22 nodes respectively. This independently checks locally generated lists, not the author's unavailable SBDD4 lists. See scripts/audit_k18_cover_completeness.mjs, results/audit-k18-cover-completeness.json. No new complete prime gate.
+
+## Main theorem premises
+At the pinned revision Defs.lean defines HypH 18 as all LRC(m) for m<18. SmallLRC.lean supplies lrc_zero, lrc_one, lrc_two, lrc_three, hypH_four; hypH_of_ge4 requires the remaining cases as arguments. Thus this module alone leaves m=4..17 (14 cases) to be proved elsewhere. The main K18Sieve.lean theorem lrc18_of_sieve_and_routes takes H, hprod (609.3 ceiling), hgates (HybridPrimeGate18 for each ledger prime); reading and hashing the proof source does not discharge any of these. Previous release remains to be independently audited. No fresh Lean build (lean/lake absent). GitHub Actions queries returned zero artifacts and zero k18 runs; direct release archive curl failed DNS. Still no access to actual gate certificates or scenario tables.
+
+Verdict: source integrity PASS; locally generated small-q census completeness PASS; 0/102 complete prime gates independently certified; upper bound and H5 for actual production inputs still unverified. 19-runner claim remains partially verified. No 20-runner experiments.
