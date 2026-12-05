@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-05",
+  "method": "Actual Python Fraction verification of concentrated kernel bounds; displayed decimals only for readability",
+  "rows": [
+    {
+      "rank_at_least": 3,
+      "degree": 32,
+      "k": 4,
+      "n": 9,
+      "a": "37/250",
+      "epsilon_approx": 0.006745215547548112,
+      "minimum_gap_approx": 0.000056265944204146467,
+      "exact_assertions": "PASS"
+    },
+    {
+      "rank_at_least": 4,
+      "degree": 54,
+      "k": 3,
+      "n": 19,
+      "a": "217/2000",
+      "epsilon_approx": 0.00842111574074527,
+      "minimum_gap_approx": 0.00015455968358716015,
+      "exact_assertions": "PASS"
+    },
+    {
+      "rank_at_least": 5,
+      "degree": 87,
+      "k": 3,
+      "n": 30,
+      "a": "749/10000",
+      "epsilon_approx": 0.01716765774695068,
+      "minimum_gap_approx": 0.00018624493069028093,
+      "exact_assertions": "PASS"
+    },
+    {
+      "rank_at_least": 6,
+      "degree": 104,
+      "k": 4,
+      "n": 27,
+      "a": "183/2500",
+      "epsilon_approx": 0.008833654463612135,
+      "minimum_gap_approx": 0.00023862733974018582,
+      "exact_assertions": "PASS"
+    },
+    {
+      "rank_at_least": 7,
+      "degree": 147,
+      "k": 3,
+      "n": 50,
+      "a": "27/400",
+      "epsilon_approx": 0.004288953203029607,
+      "minimum_gap_approx": 0.00004354524146028433,
+      "exact_assertions": "PASS"
+    },
+    {
+      "rank_at_least": 8,
+      "degree": 288,
+      "k": 4,
+      "n": 73,
+      "a": "611/10000",
+      "epsilon_approx": 0.0018795857281519235,
+      "minimum_gap_approx": 0.00011373167419292963,
+      "exact_assertions": "PASS"
+    },
+    {
+      "rank_at_least": 9,
+      "degree": 1136,
+      "k": 4,
+      "n": 285,
+      "a": "69/1250",
+      "epsilon_approx": 0.0005745542846819743,
+      "minimum_gap_approx": 0.00014671908586706695,
+      "exact_assertions": "PASS"
+    }
+  ],
+  "combined_rank_profile": [
+    9,
+    12,
+    32,
+    54,
+    87,
+    104,
+    147,
+    288,
+    1136
+  ],
+  "product_of_nine_infinity_bounds": "81209762321006592",
+  "scope": "Necessary conditions only; no new prime gates or full proof"
+}
