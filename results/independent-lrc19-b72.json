@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-05",
+  "K": 18,
+  "total_runners": 19,
+  "method": "Exact bounded hitting-set proof certificate, independently checked in Python",
+  "scope": "All distinct positive integer speeds <=72, including positive common multiples by scaling; no claim for arbitrary speeds",
+  "runs": [
+    {
+      "B": 40,
+      "times": 409,
+      "minimal_edges": 189,
+      "nodes": 957,
+      "status": "PASS"
+    },
+    {
+      "B": 55,
+      "times": 762,
+      "minimal_edges": 408,
+      "nodes": 32856,
+      "status": "PASS"
+    },
+    {
+      "B": 64,
+      "times": 1025,
+      "minimal_edges": 558,
+      "nodes": 111431,
+      "status": "PASS"
+    },
+    {
+      "B": 72,
+      "times": 1291,
+      "minimal_edges": 700,
+      "nodes": 921511,
+      "status": "PASS"
+    },
+    {
+      "B": 76,
+      "nodes": 2048000,
+      "status": "UNKNOWN"
+    },
+    {
+      "B": 80,
+      "nodes": 1769472,
+      "status": "UNKNOWN"
+    },
+    {
+      "B": 84,
+      "nodes": 1802240,
+      "status": "UNKNOWN"
+    }
+  ],
+  "verified_certificate": {
+    "B": 72,
+    "times": 700,
+    "nodes": 921511,
+    "branches": 299824,
+    "packing_leaves": 621687,
+    "dead_leaves": 0,
+    "sha256_gzip": "a21c0ea3a3e5b7331d75927f92619eb7e7583c39a9a3de6a14c7ccd74b0bfd7a",
+    "negative_tests": {
+      "truncated": "REJECTED",
+      "false_root_leaf": "REJECTED"
+    },
+    "status": "VERIFIED",
+    "speed_subsets": "41432089765583440",
+    "proof_artifact": "supplied separately as independent-lrc19-b72.zip in chat; binary not committed"
+  },
+  "lower_LRC_assumptions": [],
+  "Silver_production_assumptions": [],
+  "Lean_formalization": "not performed"
+}
