@@ -69,7 +69,19 @@
   "regression": {
     "fallback": "PASS",
     "budget_zero": "UNKNOWN",
-    "artificial_N3_empty": "EMPTY_EXACT"
+    "artificial_N3_empty": "EMPTY_EXACT",
+    "forced_shift": {
+      "status": "PASS",
+      "stage": "composite_shift",
+      "time": "601/1200",
+      "divisor": "2"
+    },
+    "forced_block": {
+      "status": "PASS",
+      "stage": "separated_block",
+      "time": "27151569/517316800",
+      "base_count": 18
+    }
   },
   "scope": "Deterministic examples only; no complete LRC proof"
 }
