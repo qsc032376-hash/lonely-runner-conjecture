@@ -1,0 +1,21 @@
+{
+  "D": 39996,
+  "n": 10000,
+  "k": 4,
+  "h": "1/10000",
+  "mean": "84981/95000",
+  "bad_mean": "10019/95000",
+  "normalization": "479365081587301602857143/10000000000000000000000000000",
+  "epsilon": "320000000000000025183349712391280534553375/4945829248565023829671325027321931561709624336",
+  "approx": {
+    "epsilon": 0.00006470098014258062,
+    "exceptional_prob_upper": 0.11790457021057023,
+    "nonexceptional_prob_upper": 0.1069359818379745,
+    "rank_nine_gap": 0.004019437090022752,
+    "component_integral_lower": 0.0003831406571443026,
+    "component_gap": 0.000318439677001722
+  },
+  "pair_compression_checks": 81,
+  "status": "PASS",
+  "scope": "Actual local Python Fraction run; mathematical theorems in pass5; no unrestricted rank ten or LRC19 proof."
+}
