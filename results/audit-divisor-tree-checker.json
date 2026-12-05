@@ -1,0 +1,73 @@
+{
+  "rows": [
+    {
+      "K": 2,
+      "q": 5,
+      "status": "COMPLETE_CONDITIONAL",
+      "nodes": 1,
+      "open": 0,
+      "leaves": 1,
+      "roots": 1
+    },
+    {
+      "K": 2,
+      "q": 7,
+      "status": "COMPLETE_CONDITIONAL",
+      "nodes": 1,
+      "open": 0,
+      "leaves": 1,
+      "roots": 1
+    },
+    {
+      "K": 4,
+      "q": 7,
+      "status": "INCOMPLETE",
+      "nodes": 12,
+      "open": 2,
+      "leaves": 3,
+      "roots": 1
+    },
+    {
+      "K": 4,
+      "q": 11,
+      "status": "INCOMPLETE",
+      "nodes": 30,
+      "open": 2,
+      "leaves": 10,
+      "roots": 4
+    },
+    {
+      "K": 4,
+      "q": 13,
+      "status": "INCOMPLETE",
+      "nodes": 20,
+      "open": 1,
+      "leaves": 6,
+      "roots": 3
+    },
+    {
+      "K": 6,
+      "q": 11,
+      "status": "INCOMPLETE",
+      "nodes": 120,
+      "open": 25,
+      "leaves": 3,
+      "roots": 1
+    }
+  ],
+  "failures": {
+    "omitted_root": true,
+    "false_div": true,
+    "omitted_child": true,
+    "false_tight": true,
+    "false_shift": true,
+    "illegal_step": true
+  },
+  "open_branch_status": "INCOMPLETE",
+  "mutation_fixture": {
+    "K": 4,
+    "q": 7,
+    "root": "1,1,2,3"
+  },
+  "scope": "Small K checker regression; not K18 gate certification"
+}
