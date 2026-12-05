@@ -1,0 +1,11 @@
+{
+  "max_speed": 40,
+  "runners": 20,
+  "nonzero_speed_count": 19,
+  "status": "PASS",
+  "covered_cases": "131282408400",
+  "search_calls": 2994170,
+  "candidate_count": 812,
+  "retained_witness_count": 198,
+  "scope": "Finite bounded-speed family only"
+}
