@@ -1,0 +1,29 @@
+{
+  "upstream": "silverdavi/lonely-runner",
+  "ref": "ce90a919f375cc6b2a72b9d4efe2ee3a8791472a",
+  "D": "232792560",
+  "prime_count": 102,
+  "routes": {
+    "tree-pure": 5,
+    "hybrid": 31,
+    "gate-block-accel": 6,
+    "gate-block": 10,
+    "gate-clean": 48,
+    "gate-c1v4": 2
+  },
+  "statuses": {
+    "CERTIFIED": 84,
+    "CERTIFIED-BYHAND": 18
+  },
+  "exact_e_upper_bound": true,
+  "exact_product_gt_e610": true,
+  "log_total_approx": 615.2937673939155,
+  "margin_approx": 5.993767393915505,
+  "product": "1654580602793490412369844387063833988550755014359940427745231036708049881131814001590350932679556200941942190521400909434548794857363242405899458129018053315076747415103047405162409730040711248152395274846303852786389690306166204389297029500672255660128508752092186320",
+  "q37_dyadic": {
+    "words": 16156,
+    "orbits": 906,
+    "enumerated": 262144
+  },
+  "scope": "Ledger arithmetic, metadata and q37 dyadic census only; not 102 gate verification"
+}
