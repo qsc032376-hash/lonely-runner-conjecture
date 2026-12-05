@@ -1,0 +1,126 @@
+{
+  "upstream": "ce90a919f375cc6b2a72b9d4efe2ee3a8791472a",
+  "results": [
+    {
+      "q": 31,
+      "n": 15,
+      "status": "COMPLETE",
+      "nodes": 15,
+      "anchored_covers": 1,
+      "anchoredHist": {
+        "15": 1
+      },
+      "minimal_covers": 1,
+      "hist": {
+        "15": 1
+      },
+      "orbits": {
+        "15": 1
+      },
+      "root_multiset_raw_upper": "680"
+    },
+    {
+      "q": 37,
+      "n": 18,
+      "status": "COMPLETE",
+      "nodes": 18,
+      "anchored_covers": 1,
+      "anchoredHist": {
+        "18": 1
+      },
+      "minimal_covers": 1,
+      "hist": {
+        "18": 1
+      },
+      "orbits": {
+        "18": 1
+      },
+      "root_multiset_raw_upper": "1"
+    },
+    {
+      "q": 53,
+      "n": 26,
+      "status": "COMPLETE",
+      "nodes": 3264,
+      "anchored_covers": 881,
+      "anchoredHist": {
+        "13": 1,
+        "14": 77,
+        "15": 450,
+        "16": 336,
+        "17": 17
+      },
+      "minimal_covers": 1497,
+      "hist": {
+        "13": 2,
+        "14": 143,
+        "15": 780,
+        "16": 546,
+        "17": 26
+      },
+      "orbits": {
+        "13": 1,
+        "14": 6,
+        "15": 30,
+        "16": 22,
+        "17": 1
+      },
+      "root_multiset_raw_upper": "6429007"
+    },
+    {
+      "q": 71,
+      "n": 35,
+      "status": "COMPLETE",
+      "nodes": 738645,
+      "anchored_covers": 267549,
+      "anchoredHist": {
+        "14": 140,
+        "15": 6456,
+        "16": 61344,
+        "17": 144925,
+        "18": 54684
+      },
+      "minimal_covers": 554309,
+      "hist": {
+        "14": 350,
+        "15": 15064,
+        "16": 134190,
+        "17": 298375,
+        "18": 106330
+      },
+      "orbits": {
+        "14": 10,
+        "15": 432,
+        "16": 3834,
+        "17": 8525,
+        "18": 3038
+      },
+      "root_multiset_raw_upper": "237971685"
+    },
+    {
+      "q": 73,
+      "n": 36,
+      "status": "COMPLETE",
+      "nodes": 958259,
+      "anchored_covers": 355840,
+      "anchoredHist": {
+        "16": 57600,
+        "17": 170000,
+        "18": 128240
+      },
+      "minimal_covers": 746080,
+      "hist": {
+        "16": 129600,
+        "17": 360000,
+        "18": 256480
+      },
+      "orbits": {
+        "16": 3610,
+        "17": 10000,
+        "18": 7145
+      },
+      "root_multiset_raw_upper": "99530080"
+    }
+  ],
+  "scope": "Level-one minimal covers and orbits only; no lift-tree gate certification"
+}
