@@ -1,0 +1,48 @@
+{
+  "runs": [
+    {
+      "B": 40,
+      "status": "PASS",
+      "nodes": 32075
+    },
+    {
+      "B": 50,
+      "status": "PASS",
+      "nodes": 180970
+    },
+    {
+      "B": 55,
+      "status": "PASS",
+      "nodes": 1004027
+    },
+    {
+      "B": 60,
+      "status": "TIME_LIMIT",
+      "nodes": 10387456
+    },
+    {
+      "B": 63,
+      "status": "PASS",
+      "nodes": 9798865,
+      "packing_prunes": 6830194,
+      "times": 1986,
+      "edges": 534,
+      "covered_cases": "6131164307078475"
+    },
+    {
+      "B": 64,
+      "status": "PASS",
+      "nodes": 10376310,
+      "packing_prunes": 7221785,
+      "times": 2050,
+      "edges": 557,
+      "covered_cases": "8719878125622720"
+    },
+    {
+      "B": 70,
+      "status": "TIME_LIMIT",
+      "nodes": 7176192
+    }
+  ],
+  "scope": "Bounded distinct positive integer speed families only. Executed compiled C++ locally. No independent proof-tree certificate."
+}
