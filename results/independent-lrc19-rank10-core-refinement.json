@@ -1,0 +1,614 @@
+{
+  "D": 79996,
+  "b": "10019/95000",
+  "epsilon": 0.00006470098036753436,
+  "sufficient_core_good_measure": "1/6000",
+  "prime_checks": 46,
+  "prime_exclusions": [
+    {
+      "prime": 2,
+      "excluded_multiplicities": [
+        10
+      ]
+    },
+    {
+      "prime": 3,
+      "excluded_multiplicities": [
+        9,
+        10
+      ]
+    },
+    {
+      "prime": 5,
+      "excluded_multiplicities": [
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "prime": 7,
+      "excluded_multiplicities": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "prime": 11,
+      "excluded_multiplicities": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "prime": 13,
+      "excluded_multiplicities": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "prime": 17,
+      "excluded_multiplicities": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "prime": 19,
+      "excluded_multiplicities": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "prime": 23,
+      "excluded_multiplicities": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "prime": 29,
+      "excluded_multiplicities": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "prime": 31,
+      "excluded_multiplicities": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "prime": 37,
+      "excluded_multiplicities": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "prime": 41,
+      "excluded_multiplicities": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "prime": 43,
+      "excluded_multiplicities": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "prime": 47,
+      "excluded_multiplicities": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "prime": 53,
+      "excluded_multiplicities": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "prime": 59,
+      "excluded_multiplicities": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "prime": 61,
+      "excluded_multiplicities": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "prime": 67,
+      "excluded_multiplicities": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "prime": 71,
+      "excluded_multiplicities": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "prime": 73,
+      "excluded_multiplicities": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "prime": 79,
+      "excluded_multiplicities": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "prime": 83,
+      "excluded_multiplicities": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "prime": 89,
+      "excluded_multiplicities": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "prime": 97,
+      "excluded_multiplicities": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "prime": 101,
+      "excluded_multiplicities": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "prime": 103,
+      "excluded_multiplicities": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "prime": 107,
+      "excluded_multiplicities": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "prime": 109,
+      "excluded_multiplicities": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "prime": 113,
+      "excluded_multiplicities": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "prime": 127,
+      "excluded_multiplicities": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "prime": 131,
+      "excluded_multiplicities": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "prime": 137,
+      "excluded_multiplicities": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "prime": 139,
+      "excluded_multiplicities": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "prime": 149,
+      "excluded_multiplicities": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "prime": 151,
+      "excluded_multiplicities": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "prime": 157,
+      "excluded_multiplicities": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "prime": 163,
+      "excluded_multiplicities": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "prime": 167,
+      "excluded_multiplicities": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "prime": 173,
+      "excluded_multiplicities": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "prime": 179,
+      "excluded_multiplicities": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "prime": 181,
+      "excluded_multiplicities": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "prime": 191,
+      "excluded_multiplicities": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "prime": 193,
+      "excluded_multiplicities": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "prime": 197,
+      "excluded_multiplicities": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "prime": 199,
+      "excluded_multiplicities": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    }
+  ],
+  "p19_min_good_lower": 0.0009229265113247515,
+  "p_ge_200_min_good_lower": 0.0009749103470751182,
+  "pivot_star_configurations": 660,
+  "per_triple_count": 84,
+  "simple_core_good_if_excess_le_4": 0.00016820821757743641,
+  "simple_core_min_short_triples": 8,
+  "simple_core_weighted_necessary": "(11/20)*t1+(3/10)*t2+(2/15)*t3+(1/20)*t4 > 4",
+  "status": "PASS",
+  "scope": "Conditional restrictions on remaining rank-ten cores; not rank eleven."
+}
