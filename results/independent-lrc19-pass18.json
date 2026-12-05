@@ -1,0 +1,22 @@
+{
+  "D0": 79996,
+  "grid_modulus_min": 5000,
+  "D": 260,
+  "n": 66,
+  "k": 4,
+  "narrow_radius": "409/10000",
+  "h": "281/23750",
+  "epsilon": "17484729926156117346356452030834730451971046875/46660258591789586074571232980142284829306218968818",
+  "epsilon_approx": 0.0003747242397244828,
+  "pair_overlap_lower": "3684128234669625407240719561690156643615948721723921929/583034673273292874465310956601393126235678099024287500000",
+  "pair_overlap_lower_approx": 0.006318883599128108,
+  "pair_threshold_approx": 0.0063130994560348114,
+  "fibre_good_lower_approx": 0.00023837344478455113,
+  "core_good_lower_approx": 0.00021323382853932567,
+  "core_good_threshold": "1/6000",
+  "ratio_coefficient_cap": 67600,
+  "parameter_tests": 40529,
+  "elimination_regression_checks": 13,
+  "status": "PASS",
+  "scope": "Necessary modular short relations for residual rank-one cores; no rank eleven or full LRC19"
+}
