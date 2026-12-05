@@ -1,0 +1,75 @@
+{
+  "total": 316,
+  "verified": 316,
+  "stages": {
+    "small_denominator": 128,
+    "modular_grid": 187,
+    "speed_ratio": 1
+  },
+  "families": {
+    "random_1000": {
+      "total": 100,
+      "pass": 100,
+      "unknown": 0,
+      "empty": 0,
+      "stages": {
+        "small_denominator": 97,
+        "modular_grid": 2,
+        "speed_ratio": 1
+      }
+    },
+    "forced_small_divisors": {
+      "total": 100,
+      "pass": 100,
+      "unknown": 0,
+      "empty": 0,
+      "stages": {
+        "modular_grid": 100
+      }
+    },
+    "divisible_cluster": {
+      "total": 100,
+      "pass": 100,
+      "unknown": 0,
+      "empty": 0,
+      "stages": {
+        "small_denominator": 21,
+        "modular_grid": 79
+      }
+    },
+    "prior_grid_obstruction": {
+      "total": 14,
+      "pass": 14,
+      "unknown": 0,
+      "empty": 0,
+      "stages": {
+        "small_denominator": 8,
+        "modular_grid": 6
+      }
+    },
+    "tight": {
+      "total": 1,
+      "pass": 1,
+      "unknown": 0,
+      "empty": 0,
+      "stages": {
+        "small_denominator": 1
+      }
+    },
+    "scaled_tight": {
+      "total": 1,
+      "pass": 1,
+      "unknown": 0,
+      "empty": 0,
+      "stages": {
+        "small_denominator": 1
+      }
+    }
+  },
+  "regression": {
+    "fallback": "PASS",
+    "budget_zero": "UNKNOWN",
+    "artificial_N3_empty": "EMPTY_EXACT"
+  },
+  "scope": "Deterministic examples only; no complete LRC proof"
+}
