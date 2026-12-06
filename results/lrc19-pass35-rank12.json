@@ -1,0 +1,76 @@
+{
+  "scope": "Standalone computer-assisted short-relation rank12 for hypothetical LRC19 counterexamples, not full proof",
+  "tested": 188,
+  "unsat": 175,
+  "sat": 13,
+  "total_nodes": 18155600,
+  "eleven": {
+    "beta": "3182/59375",
+    "gap": "3/3125",
+    "profile": [
+      1,
+      3,
+      5,
+      7,
+      9,
+      12,
+      31,
+      53,
+      284,
+      284
+    ],
+    "prime_count": 83,
+    "log_lower": 442.9711375975961,
+    "log_upper": 427.117326891575,
+    "exact_integer_square_comparison": true
+  },
+  "twelve": {
+    "beta": "12671/237500",
+    "gap": "9/12500",
+    "profile": [
+      1,
+      3,
+      5,
+      7,
+      9,
+      12,
+      31,
+      53,
+      273,
+      273,
+      8383
+    ],
+    "prime_count": 107,
+    "log_lower": 598.4514191680347,
+    "log_upper": 593.0137039112014,
+    "exact_integer_square_comparison": true
+  },
+  "rank12": {
+    "D": 2635,
+    "h": "9/12500",
+    "mass_lower": "1443194086324162972329/80000000000000000000",
+    "remaining_dimension": 6
+  },
+  "gcd_classification": {
+    "tested": 312,
+    "unsat": 142,
+    "sat_relaxations": 170,
+    "unknown": 0,
+    "witness_checks": 2177,
+    "allowed_divisors": 171,
+    "maxima": [
+      1,
+      2,
+      4,
+      8,
+      24,
+      36,
+      120,
+      480,
+      3360
+    ]
+  },
+  "archive_sha256": "7d1074df706a4e18af8a8a6c836632bcf105665808a66304ddcf515afcb8fb12",
+  "status": "PASS; independent audit and full LRC proof incomplete",
+  "dependencies": "Classical through seven runners, Chen-Cusick, coalescence and centered transfer proved in note; no earlier computational gates or high-runner conjecture."
+}
