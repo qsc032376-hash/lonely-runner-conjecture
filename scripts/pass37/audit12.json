@@ -1,0 +1,644 @@
+[
+  {
+    "p": 2,
+    "status": "UNSAT",
+    "nodes": 1,
+    "witness": []
+  },
+  {
+    "p": 3,
+    "status": "UNSAT",
+    "nodes": 1,
+    "witness": []
+  },
+  {
+    "p": 5,
+    "status": "UNSAT",
+    "nodes": 1,
+    "witness": []
+  },
+  {
+    "p": 7,
+    "status": "UNSAT",
+    "nodes": 1,
+    "witness": []
+  },
+  {
+    "p": 11,
+    "status": "UNSAT",
+    "nodes": 1,
+    "witness": []
+  },
+  {
+    "p": 13,
+    "status": "UNSAT",
+    "nodes": 1,
+    "witness": []
+  },
+  {
+    "p": 17,
+    "status": "UNSAT",
+    "nodes": 1,
+    "witness": []
+  },
+  {
+    "p": 29,
+    "status": "UNSAT",
+    "nodes": 1,
+    "witness": []
+  },
+  {
+    "p": 31,
+    "status": "UNSAT",
+    "nodes": 1,
+    "witness": []
+  },
+  {
+    "p": 37,
+    "status": "UNSAT",
+    "nodes": 1,
+    "witness": []
+  },
+  {
+    "p": 53,
+    "status": "UNSAT",
+    "nodes": 1,
+    "witness": []
+  },
+  {
+    "p": 71,
+    "status": "UNSAT",
+    "nodes": 17,
+    "witness": []
+  },
+  {
+    "p": 73,
+    "status": "UNSAT",
+    "nodes": 2,
+    "witness": []
+  },
+  {
+    "p": 83,
+    "status": "UNSAT",
+    "nodes": 2082,
+    "witness": []
+  },
+  {
+    "p": 89,
+    "status": "UNSAT",
+    "nodes": 447,
+    "witness": []
+  },
+  {
+    "p": 103,
+    "status": "UNSAT",
+    "nodes": 2332,
+    "witness": []
+  },
+  {
+    "p": 127,
+    "status": "UNSAT",
+    "nodes": 4183,
+    "witness": []
+  },
+  {
+    "p": 131,
+    "status": "UNSAT",
+    "nodes": 2328,
+    "witness": []
+  },
+  {
+    "p": 137,
+    "status": "UNSAT",
+    "nodes": 22068,
+    "witness": []
+  },
+  {
+    "p": 149,
+    "status": "UNSAT",
+    "nodes": 3664,
+    "witness": []
+  },
+  {
+    "p": 157,
+    "status": "UNSAT",
+    "nodes": 32471,
+    "witness": []
+  },
+  {
+    "p": 163,
+    "status": "UNSAT",
+    "nodes": 9905,
+    "witness": []
+  },
+  {
+    "p": 167,
+    "status": "UNSAT",
+    "nodes": 7925,
+    "witness": []
+  },
+  {
+    "p": 173,
+    "status": "UNSAT",
+    "nodes": 41149,
+    "witness": []
+  },
+  {
+    "p": 179,
+    "status": "UNSAT",
+    "nodes": 16967,
+    "witness": []
+  },
+  {
+    "p": 181,
+    "status": "UNSAT",
+    "nodes": 15645,
+    "witness": []
+  },
+  {
+    "p": 191,
+    "status": "UNSAT",
+    "nodes": 78835,
+    "witness": []
+  },
+  {
+    "p": 193,
+    "status": "UNSAT",
+    "nodes": 74899,
+    "witness": []
+  },
+  {
+    "p": 197,
+    "status": "UNSAT",
+    "nodes": 39515,
+    "witness": []
+  },
+  {
+    "p": 199,
+    "status": "UNSAT",
+    "nodes": 30504,
+    "witness": []
+  },
+  {
+    "p": 211,
+    "status": "UNSAT",
+    "nodes": 44485,
+    "witness": []
+  },
+  {
+    "p": 223,
+    "status": "UNSAT",
+    "nodes": 9830,
+    "witness": []
+  },
+  {
+    "p": 229,
+    "status": "UNSAT",
+    "nodes": 96458,
+    "witness": []
+  },
+  {
+    "p": 233,
+    "status": "UNSAT",
+    "nodes": 57822,
+    "witness": []
+  },
+  {
+    "p": 239,
+    "status": "UNSAT",
+    "nodes": 29847,
+    "witness": []
+  },
+  {
+    "p": 241,
+    "status": "UNSAT",
+    "nodes": 21376,
+    "witness": []
+  },
+  {
+    "p": 251,
+    "status": "UNSAT",
+    "nodes": 47926,
+    "witness": []
+  },
+  {
+    "p": 257,
+    "status": "UNSAT",
+    "nodes": 17580,
+    "witness": []
+  },
+  {
+    "p": 269,
+    "status": "UNSAT",
+    "nodes": 45185,
+    "witness": []
+  },
+  {
+    "p": 271,
+    "status": "UNSAT",
+    "nodes": 38489,
+    "witness": []
+  },
+  {
+    "p": 277,
+    "status": "UNSAT",
+    "nodes": 20728,
+    "witness": []
+  },
+  {
+    "p": 281,
+    "status": "UNSAT",
+    "nodes": 13162,
+    "witness": []
+  },
+  {
+    "p": 293,
+    "status": "UNSAT",
+    "nodes": 34547,
+    "witness": []
+  },
+  {
+    "p": 307,
+    "status": "UNSAT",
+    "nodes": 51109,
+    "witness": []
+  },
+  {
+    "p": 311,
+    "status": "UNSAT",
+    "nodes": 38931,
+    "witness": []
+  },
+  {
+    "p": 313,
+    "status": "UNSAT",
+    "nodes": 27695,
+    "witness": []
+  },
+  {
+    "p": 317,
+    "status": "UNSAT",
+    "nodes": 22935,
+    "witness": []
+  },
+  {
+    "p": 331,
+    "status": "UNSAT",
+    "nodes": 31484,
+    "witness": []
+  },
+  {
+    "p": 337,
+    "status": "UNSAT",
+    "nodes": 22427,
+    "witness": []
+  },
+  {
+    "p": 347,
+    "status": "UNSAT",
+    "nodes": 40384,
+    "witness": []
+  },
+  {
+    "p": 349,
+    "status": "UNSAT",
+    "nodes": 41261,
+    "witness": []
+  },
+  {
+    "p": 353,
+    "status": "UNSAT",
+    "nodes": 30212,
+    "witness": []
+  },
+  {
+    "p": 367,
+    "status": "UNSAT",
+    "nodes": 44951,
+    "witness": []
+  },
+  {
+    "p": 373,
+    "status": "UNSAT",
+    "nodes": 32772,
+    "witness": []
+  },
+  {
+    "p": 383,
+    "status": "UNSAT",
+    "nodes": 83601,
+    "witness": []
+  },
+  {
+    "p": 389,
+    "status": "UNSAT",
+    "nodes": 55478,
+    "witness": []
+  },
+  {
+    "p": 401,
+    "status": "UNSAT",
+    "nodes": 101265,
+    "witness": []
+  },
+  {
+    "p": 409,
+    "status": "UNSAT",
+    "nodes": 69639,
+    "witness": []
+  },
+  {
+    "p": 419,
+    "status": "UNSAT",
+    "nodes": 112495,
+    "witness": []
+  },
+  {
+    "p": 421,
+    "status": "UNSAT",
+    "nodes": 95309,
+    "witness": []
+  },
+  {
+    "p": 431,
+    "status": "UNSAT",
+    "nodes": 57481,
+    "witness": []
+  },
+  {
+    "p": 439,
+    "status": "UNSAT",
+    "nodes": 113735,
+    "witness": []
+  },
+  {
+    "p": 443,
+    "status": "UNSAT",
+    "nodes": 95851,
+    "witness": []
+  },
+  {
+    "p": 449,
+    "status": "UNSAT",
+    "nodes": 66862,
+    "witness": []
+  },
+  {
+    "p": 457,
+    "status": "UNSAT",
+    "nodes": 135054,
+    "witness": []
+  },
+  {
+    "p": 461,
+    "status": "UNSAT",
+    "nodes": 116534,
+    "witness": []
+  },
+  {
+    "p": 463,
+    "status": "UNSAT",
+    "nodes": 114402,
+    "witness": []
+  },
+  {
+    "p": 467,
+    "status": "UNSAT",
+    "nodes": 90860,
+    "witness": []
+  },
+  {
+    "p": 479,
+    "status": "UNSAT",
+    "nodes": 129823,
+    "witness": []
+  },
+  {
+    "p": 487,
+    "status": "UNSAT",
+    "nodes": 95362,
+    "witness": []
+  },
+  {
+    "p": 499,
+    "status": "UNSAT",
+    "nodes": 136232,
+    "witness": []
+  },
+  {
+    "p": 503,
+    "status": "UNSAT",
+    "nodes": 125444,
+    "witness": []
+  },
+  {
+    "p": 521,
+    "status": "UNSAT",
+    "nodes": 140387,
+    "witness": []
+  },
+  {
+    "p": 523,
+    "status": "UNSAT",
+    "nodes": 118836,
+    "witness": []
+  },
+  {
+    "p": 541,
+    "status": "UNSAT",
+    "nodes": 134060,
+    "witness": []
+  },
+  {
+    "p": 557,
+    "status": "UNSAT",
+    "nodes": 189636,
+    "witness": []
+  },
+  {
+    "p": 571,
+    "status": "UNSAT",
+    "nodes": 253029,
+    "witness": []
+  },
+  {
+    "p": 577,
+    "status": "UNSAT",
+    "nodes": 176863,
+    "witness": []
+  },
+  {
+    "p": 593,
+    "status": "UNSAT",
+    "nodes": 245908,
+    "witness": []
+  },
+  {
+    "p": 599,
+    "status": "UNSAT",
+    "nodes": 161127,
+    "witness": []
+  },
+  {
+    "p": 613,
+    "status": "UNSAT",
+    "nodes": 233267,
+    "witness": []
+  },
+  {
+    "p": 617,
+    "status": "UNSAT",
+    "nodes": 164453,
+    "witness": []
+  },
+  {
+    "p": 631,
+    "status": "UNSAT",
+    "nodes": 217972,
+    "witness": []
+  },
+  {
+    "p": 647,
+    "status": "UNSAT",
+    "nodes": 268591,
+    "witness": []
+  },
+  {
+    "p": 653,
+    "status": "UNSAT",
+    "nodes": 142614,
+    "witness": []
+  },
+  {
+    "p": 673,
+    "status": "UNSAT",
+    "nodes": 147135,
+    "witness": []
+  },
+  {
+    "p": 691,
+    "status": "UNSAT",
+    "nodes": 156232,
+    "witness": []
+  },
+  {
+    "p": 709,
+    "status": "UNSAT",
+    "nodes": 170907,
+    "witness": []
+  },
+  {
+    "p": 727,
+    "status": "UNSAT",
+    "nodes": 213054,
+    "witness": []
+  },
+  {
+    "p": 743,
+    "status": "UNSAT",
+    "nodes": 256440,
+    "witness": []
+  },
+  {
+    "p": 761,
+    "status": "UNSAT",
+    "nodes": 325106,
+    "witness": []
+  },
+  {
+    "p": 787,
+    "status": "UNSAT",
+    "nodes": 147823,
+    "witness": []
+  },
+  {
+    "p": 821,
+    "status": "UNSAT",
+    "nodes": 257717,
+    "witness": []
+  },
+  {
+    "p": 823,
+    "status": "UNSAT",
+    "nodes": 216586,
+    "witness": []
+  },
+  {
+    "p": 839,
+    "status": "UNSAT",
+    "nodes": 296530,
+    "witness": []
+  },
+  {
+    "p": 857,
+    "status": "UNSAT",
+    "nodes": 266709,
+    "witness": []
+  },
+  {
+    "p": 859,
+    "status": "UNSAT",
+    "nodes": 225567,
+    "witness": []
+  },
+  {
+    "p": 877,
+    "status": "UNSAT",
+    "nodes": 312509,
+    "witness": []
+  },
+  {
+    "p": 937,
+    "status": "UNSAT",
+    "nodes": 194909,
+    "witness": []
+  },
+  {
+    "p": 953,
+    "status": "UNSAT",
+    "nodes": 285961,
+    "witness": []
+  },
+  {
+    "p": 971,
+    "status": "UNSAT",
+    "nodes": 231063,
+    "witness": []
+  },
+  {
+    "p": 991,
+    "status": "UNSAT",
+    "nodes": 251464,
+    "witness": []
+  },
+  {
+    "p": 1009,
+    "status": "UNSAT",
+    "nodes": 242750,
+    "witness": []
+  },
+  {
+    "p": 1049,
+    "status": "UNSAT",
+    "nodes": 203491,
+    "witness": []
+  },
+  {
+    "p": 1087,
+    "status": "UNSAT",
+    "nodes": 201473,
+    "witness": []
+  },
+  {
+    "p": 1103,
+    "status": "UNSAT",
+    "nodes": 314969,
+    "witness": []
+  },
+  {
+    "p": 1123,
+    "status": "UNSAT",
+    "nodes": 264543,
+    "witness": []
+  }
+]
