@@ -1,0 +1,185 @@
+{
+  "scope": "LRC19 12-frequency obstruction only; no rank increase",
+  "old_backlog": 39,
+  "resolved_unsat": 8,
+  "resolved_sat_relaxation": 13,
+  "remaining_original_unknown": 18,
+  "remaining_breakdown": {
+    "prime": 6,
+    "grid": 10,
+    "boundary": 0,
+    "square": 2
+  },
+  "additional_211_unknown": true,
+  "new_primes": [
+    179,
+    181
+  ],
+  "new_forced_composites": [
+    145,
+    166,
+    201,
+    206,
+    247,
+    323
+  ],
+  "mandatory_prime_count": 32,
+  "decisive": [
+    {
+      "d": 145,
+      "K": 7,
+      "req": [
+        5,
+        29
+      ],
+      "nodes": 856783,
+      "cap": 1000000
+    },
+    {
+      "d": 166,
+      "K": 8,
+      "req": [
+        2,
+        83
+      ],
+      "nodes": 315920,
+      "cap": 1000000
+    },
+    {
+      "d": 206,
+      "K": 10,
+      "req": [
+        2,
+        103
+      ],
+      "nodes": 544978,
+      "cap": 1000000
+    },
+    {
+      "p": 179,
+      "K": 9,
+      "nodes": 4130027,
+      "cap": 5000000
+    },
+    {
+      "p": 181,
+      "K": 9,
+      "nodes": 3845355,
+      "cap": 5000000
+    },
+    {
+      "d": 201,
+      "K": 10,
+      "req": [
+        3,
+        67
+      ],
+      "nodes": 4793517,
+      "cap": 5000000
+    }
+  ],
+  "boundary": [
+    [
+      "p",
+      "b",
+      "status",
+      "nodes"
+    ],
+    [
+      11,
+      0,
+      "SAT",
+      4983
+    ],
+    [
+      11,
+      1,
+      "UNSAT",
+      2328
+    ],
+    [
+      11,
+      2,
+      "UNSAT",
+      8
+    ],
+    [
+      13,
+      0,
+      "UNSAT",
+      24185
+    ],
+    [
+      13,
+      1,
+      "UNSAT",
+      9101
+    ],
+    [
+      13,
+      2,
+      "UNSAT",
+      8
+    ],
+    [
+      17,
+      0,
+      "UNSAT",
+      45241
+    ],
+    [
+      17,
+      1,
+      "UNSAT",
+      33081
+    ],
+    [
+      17,
+      2,
+      "UNSAT",
+      8
+    ]
+  ],
+  "witness209": [
+    1,
+    18,
+    96,
+    75,
+    56,
+    39,
+    94,
+    37,
+    20,
+    58
+  ],
+  "square_status": [
+    "17 0 UNKNOWN 1500001",
+    "19 0 UNKNOWN 1500001",
+    "WALL_TIMEOUT 19"
+  ],
+  "count_scan": {
+    "moduli": 443,
+    "vectors": 111800,
+    "new_forced": []
+  },
+  "triple_gcd_bound": 470292480,
+  "pivot_multiplicity": {
+    "17": [
+      1,
+      2,
+      3
+    ],
+    "19": [
+      1,
+      2
+    ]
+  },
+  "cyclic_regressions": 7342,
+  "product_divisor": "19757416480684690507873051323335401269882837885730038480",
+  "log_lower": 127.32312396054571,
+  "log_upper": 1043.4091819845203,
+  "pass29_recheck": "65 types regenerated, 177147 mod27 lifts, no survivors; earlier analytic dependencies not independently certified",
+  "archive_sha256": "6a89dbe6c5a63dba8656f8b048a0860181c0baf6bacc29a2609d40bb051cf532",
+  "LRC20": "paused",
+  "status": "completed targeted checks; not a full proof"
+}
