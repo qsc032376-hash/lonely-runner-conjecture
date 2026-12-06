@@ -1,0 +1,89 @@
+{
+  "scope": "19 total runners; conditional on pass37 independent finite proof, not rank13 closure",
+  "short_relation_cutoff": 2603,
+  "rank12_core": {
+    "dimension": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "size": "d+12",
+    "proper_flat_nullity_max": 3
+  },
+  "prime13": {
+    "baseline": 69,
+    "UNSAT": 19,
+    "SAT": 24,
+    "UNKNOWN": 26,
+    "new_nodes": 3206202,
+    "exclusions": [
+      {
+        "p": 151,
+        "nodes": 29566
+      },
+      {
+        "p": 163,
+        "nodes": 176057
+      },
+      {
+        "p": 167,
+        "nodes": 145793
+      },
+      {
+        "p": 173,
+        "nodes": 720933
+      },
+      {
+        "p": 179,
+        "nodes": 344216
+      },
+      {
+        "p": 181,
+        "nodes": 296311
+      }
+    ],
+    "p193": {
+      "status": "SAT",
+      "nodes": 93312
+    },
+    "extra_mandatory_prime": 19,
+    "mandatory_count": 20,
+    "log_product_lower": 70.54853084986073
+  },
+  "rank13_bound": {
+    "profile": [
+      1,
+      3,
+      5,
+      7,
+      9,
+      12,
+      31,
+      52,
+      239,
+      239,
+      1854,
+      2529
+    ],
+    "max_speed": "14619076184902676346961920",
+    "log_product_upper": 742.8479638195922
+  },
+  "four_gcd": {
+    "first_stage_new": 1403,
+    "first_stage_excluded": 938,
+    "first_stage_retained_including_one": 466,
+    "joint_tested": 489,
+    "joint_excluded": 217,
+    "joint_feasible_profiles": 272,
+    "candidates_including_one": 273,
+    "max": 10800,
+    "nodes": 64500,
+    "witness_checks": 4134,
+    "caps": 0
+  },
+  "rank13_proved": false,
+  "archive_sha256": "8431bb910e1fdf0a1fbcd217b5bb88ce9f0442efb95a3fafbe8764a4419cb071"
+}
