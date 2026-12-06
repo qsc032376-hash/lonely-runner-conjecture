@@ -1,0 +1,71 @@
+{
+  "LRC19": {
+    "matchings": 2027025,
+    "histograms_total": 12870,
+    "histograms_feasible": 12731,
+    "histograms_excluded": 139,
+    "q2_histogram": [
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  "LRC20": {
+    "cutoff": 868,
+    "b": "13/125",
+    "h": "1/500",
+    "mass_lower": "60835403362058563731/3200000000000000000",
+    "mass_approx": 19.0110635506433,
+    "conditional_B3_min": "24948/390625",
+    "grouped_cases": [
+      {
+        "d": 6,
+        "parallel_excess": 0,
+        "triangles_cap": 5,
+        "four_circuits_cap": 170,
+        "lower": "30010313603/732421875000",
+        "approx": 0.04097408150596267
+      },
+      {
+        "d": 7,
+        "parallel_excess": 0,
+        "triangles_cap": 1,
+        "four_circuits_cap": 25,
+        "lower": "9452883309/244140625000",
+        "approx": 0.038719010033664
+      },
+      {
+        "d": 8,
+        "parallel_excess": 0,
+        "triangles_cap": 1,
+        "four_circuits_cap": 4,
+        "lower": "968657431/2929687500000",
+        "approx": 0.00033063506978133335
+      },
+      {
+        "d": 6,
+        "parallel_excess": 1,
+        "triangles_cap": 0,
+        "four_circuits_cap": 113,
+        "weighted_five_count": "728",
+        "lower": "2232931483/29296875000",
+        "approx": 0.07621739461973333
+      }
+    ],
+    "remaining_dimensions": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "status": "PASS",
+  "execution": "Observed local Python output summary; script regenerates all excluded histograms."
+}
