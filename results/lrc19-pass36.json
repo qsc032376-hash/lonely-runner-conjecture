@@ -1,0 +1,53 @@
+{
+  "scope": "Conditional LRC19 rank transfer, not independently reproduced external LRC theorems",
+  "N": 18,
+  "beta": "1/19",
+  "rows": [
+    {
+      "rank": 12,
+      "assumption": "arXiv:2604.23906v3 Theorem 1.3",
+      "h": "6/247",
+      "D": 54,
+      "C": "11138466829418081/11170946865601250",
+      "Z_approx": 19.736248293506918,
+      "exact_excess_numerator_bits": 5760
+    },
+    {
+      "rank": 13,
+      "assumption": "arXiv:2609.02604v2",
+      "h": "5/266",
+      "D": 72,
+      "C": "1799919405345217/1803059114690400",
+      "Z_approx": 19.51017111187492,
+      "exact_excess_numerator_bits": 7301
+    },
+    {
+      "rank": 14,
+      "assumption": "arXiv:2609.02604v2",
+      "h": "4/285",
+      "D": 99,
+      "C": "1186891413689669/1188044925046875",
+      "Z_approx": 18.060197686485797,
+      "exact_excess_numerator_bits": 9914
+    }
+  ],
+  "table1_arithmetic": [
+    {
+      "k": 10,
+      "primes": 61,
+      "product_exceeds_bound": true
+    },
+    {
+      "k": 11,
+      "primes": 76,
+      "product_exceeds_bound": true
+    },
+    {
+      "k": 12,
+      "primes": 91,
+      "product_exceeds_bound": true
+    }
+  ],
+  "external_gate_reproduction": "not performed",
+  "independent_rank_upgrade": false
+}
