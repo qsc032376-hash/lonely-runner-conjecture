@@ -1,0 +1,199 @@
+{
+  "status": "PASS",
+  "scope": "Necessary conditions for the twelve-frequency subproblem; no new rank theorem or full proof.",
+  "prime_decisive": [
+    {
+      "p": 127,
+      "K": 6,
+      "status": "UNSAT",
+      "nodes": 106156,
+      "cap": 1000000
+    },
+    {
+      "p": 137,
+      "K": 7,
+      "status": "UNSAT",
+      "nodes": 2687317,
+      "cap": 10000000
+    },
+    {
+      "p": 139,
+      "K": 7,
+      "status": "SAT",
+      "nodes": 117444,
+      "cap": 1000000,
+      "witness": [
+        43,
+        44,
+        40,
+        42,
+        65,
+        54,
+        12,
+        50,
+        41,
+        15,
+        52,
+        1
+      ]
+    },
+    {
+      "p": 149,
+      "K": 7,
+      "status": "UNSAT",
+      "nodes": 96880,
+      "cap": 1000000
+    },
+    {
+      "p": 151,
+      "K": 7,
+      "nodes": 20396,
+      "cap": 500000,
+      "status": "UNSAT"
+    },
+    {
+      "p": 167,
+      "K": 8,
+      "nodes": 453341,
+      "cap": 500000,
+      "status": "UNSAT"
+    },
+    {
+      "p": 173,
+      "K": 8,
+      "nodes": 65428,
+      "cap": 500000,
+      "status": "UNSAT"
+    },
+    {
+      "p": 191,
+      "K": 9,
+      "nodes": 328040,
+      "cap": 500000,
+      "status": "UNSAT"
+    }
+  ],
+  "dyadic_decisive": [
+    {
+      "p": 43,
+      "M": 172,
+      "K": 8,
+      "nodes": 199059,
+      "cap": 250000,
+      "solver": "dyadic",
+      "status": "UNSAT"
+    },
+    {
+      "p": 43,
+      "M": 172,
+      "K": 9,
+      "nodes": 1931115,
+      "cap": 5000000,
+      "solver": "parity",
+      "status": "UNSAT"
+    },
+    {
+      "p": 47,
+      "M": 94,
+      "K": 4,
+      "nodes": 82,
+      "cap": 250000,
+      "solver": "dyadic",
+      "status": "UNSAT"
+    },
+    {
+      "p": 47,
+      "M": 188,
+      "K": 9,
+      "nodes": 1016,
+      "cap": 250000,
+      "solver": "dyadic",
+      "status": "UNSAT"
+    },
+    {
+      "p": 59,
+      "M": 118,
+      "K": 6,
+      "nodes": 971002,
+      "cap": 1000000,
+      "solver": "parity",
+      "status": "UNSAT"
+    },
+    {
+      "p": 67,
+      "M": 134,
+      "K": 6,
+      "nodes": 6806,
+      "cap": 250000,
+      "solver": "dyadic",
+      "status": "UNSAT"
+    },
+    {
+      "p": 67,
+      "M": 134,
+      "K": 7,
+      "nodes": 25736,
+      "cap": 250000,
+      "solver": "dyadic",
+      "status": "UNSAT"
+    }
+  ],
+  "composite_tests": 52,
+  "common_forced_composites": [
+    35,
+    91,
+    169,
+    221
+  ],
+  "additional_20_composites": [
+    133,
+    247,
+    323
+  ],
+  "composite_unknown": [
+    289,
+    361
+  ],
+  "LRC19": {
+    "new_primes": [
+      43,
+      47,
+      59,
+      67,
+      127,
+      137,
+      149,
+      151,
+      167
+    ],
+    "prime_count": 28,
+    "product_divisor": "196905271691751873212870196788756702517674762160",
+    "log_lower": 108.89905194346592,
+    "log_upper": 1043.4091819845203
+  },
+  "LRC20": {
+    "new_primes": [
+      43,
+      47,
+      59,
+      67,
+      127,
+      137,
+      149,
+      151,
+      167,
+      173,
+      191
+    ],
+    "prime_count": 31,
+    "product_divisor": "123620476957700585784884528337326866704539016155004720",
+    "log_lower": 122.24905594517678,
+    "log_upper": 573.4708476763475
+  },
+  "source_sha256": {
+    "gate": "d021eb390b72f0ddf637f4c2178d26ab31b4a854d6f339fdf9ad848fc5cef84d",
+    "dyadic": "859ce065e80a66fb57d443e3c8c78f21a970d3216a21e5ea71d952b50610f245",
+    "parity": "448c43968c8b0f69deef97b68959605acd43ec886624e6ad4a36cff5457a2404",
+    "composite": "325783037579672bc46677848244393911cfff15a7a85b5fe9a706352746b078"
+  }
+}
