@@ -1,0 +1,184 @@
+{
+  "LRC19": {
+    "unrestricted_matchings": 2027025,
+    "unrestricted_histograms": 12731,
+    "columns": [
+      "q",
+      "edges",
+      "matchings",
+      "histograms"
+    ],
+    "small_q": [
+      [
+        2,
+        8,
+        1,
+        1
+      ],
+      [
+        3,
+        14,
+        1,
+        1
+      ],
+      [
+        4,
+        22,
+        34,
+        34
+      ],
+      [
+        5,
+        28,
+        93,
+        46
+      ],
+      [
+        6,
+        36,
+        473,
+        286
+      ],
+      [
+        7,
+        42,
+        902,
+        376
+      ],
+      [
+        8,
+        50,
+        2578,
+        1325
+      ],
+      [
+        9,
+        56,
+        5757,
+        2209
+      ],
+      [
+        10,
+        64,
+        16550,
+        5513
+      ],
+      [
+        11,
+        70,
+        31929,
+        6831
+      ],
+      [
+        12,
+        78,
+        73239,
+        9703
+      ],
+      [
+        13,
+        84,
+        128248,
+        9476
+      ],
+      [
+        14,
+        92,
+        259898,
+        11532
+      ],
+      [
+        15,
+        98,
+        422481,
+        11732
+      ],
+      [
+        16,
+        106,
+        773186,
+        12447
+      ],
+      [
+        17,
+        112,
+        1190672,
+        12419
+      ],
+      [
+        18,
+        120,
+        2027025,
+        12731
+      ]
+    ],
+    "q2_histogram": [
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "q3_histogram": [
+      2,
+      0,
+      0,
+      2,
+      2,
+      2,
+      0,
+      0,
+      0
+    ],
+    "large_q_relaxation_complete": true
+  },
+  "LRC20": {
+    "cutoff": 868,
+    "b": "13/125",
+    "mass_lower": "60835403362058563731/3200000000000000000",
+    "bounds": {
+      "affine_rank2_11_simple": {
+        "exact": "401/31250",
+        "approx": 0.012832
+      },
+      "affine_rank3_13_simple": {
+        "exact": "8713/156250",
+        "approx": 0.0557632
+      },
+      "affine_rank3_13_parallel": {
+        "exact": "120117/3906250",
+        "approx": 0.030749952
+      },
+      "affine_rank4_14_simple": {
+        "exact": "35491/390625",
+        "approx": 0.09085696
+      },
+      "affine_rank3_12_triple_independent": {
+        "exact": "85307/390625",
+        "approx": 0.21838592
+      },
+      "affine_rank4_13_triple_independent": {
+        "exact": "331908/1953125",
+        "approx": 0.169936896
+      },
+      "rank5_simple_girth4": {
+        "exact": "15548972831/146484375000",
+        "approx": 0.10614765452629334
+      }
+    },
+    "remaining_dimensions": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "d4_simple_required": true,
+    "d3_no_triple_parallel_class": true
+  },
+  "status": "PASS",
+  "execution": "Compact summary of actual local Python stdout. Run committed script for full output."
+}
