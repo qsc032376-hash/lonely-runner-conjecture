@@ -1,0 +1,234 @@
+{
+  "scope": "LRC19 twelve-frequency obstruction; no rank increase",
+  "original_backlog": 18,
+  "additional_checks": 1,
+  "original_unknown": 0,
+  "unsat_checks": 18,
+  "sat_relaxations": 1,
+  "cap": 3000000,
+  "rows": [
+    {
+      "kind": "prime",
+      "d": 157,
+      "K": 8,
+      "req": [],
+      "status": "UNSAT",
+      "nodes": 38444
+    },
+    {
+      "kind": "prime",
+      "d": 173,
+      "K": 9,
+      "req": [],
+      "status": "UNSAT",
+      "nodes": 47308
+    },
+    {
+      "kind": "prime",
+      "d": 191,
+      "K": 10,
+      "req": [],
+      "status": "UNSAT",
+      "nodes": 90098
+    },
+    {
+      "kind": "prime",
+      "d": 193,
+      "K": 10,
+      "req": [],
+      "status": "UNSAT",
+      "nodes": 85656
+    },
+    {
+      "kind": "prime",
+      "d": 197,
+      "K": 10,
+      "req": [],
+      "status": "UNSAT",
+      "nodes": 45060
+    },
+    {
+      "kind": "prime",
+      "d": 199,
+      "K": 10,
+      "req": [],
+      "status": "UNSAT",
+      "nodes": 34291
+    },
+    {
+      "kind": "prime",
+      "d": 211,
+      "K": 11,
+      "req": [],
+      "status": "UNSAT",
+      "nodes": 49752
+    },
+    {
+      "kind": "grid",
+      "d": 185,
+      "K": 9,
+      "req": [
+        5,
+        37
+      ],
+      "status": "UNSAT",
+      "nodes": 50171
+    },
+    {
+      "kind": "grid",
+      "d": 194,
+      "K": 10,
+      "req": [
+        2
+      ],
+      "status": "SAT",
+      "nodes": 630740,
+      "witness": [
+        2,
+        83,
+        13,
+        70,
+        72,
+        32,
+        67,
+        44,
+        19,
+        12,
+        17,
+        5
+      ]
+    },
+    {
+      "kind": "grid",
+      "d": 202,
+      "K": 10,
+      "req": [
+        2
+      ],
+      "status": "UNSAT",
+      "nodes": 736157
+    },
+    {
+      "kind": "grid",
+      "d": 213,
+      "K": 11,
+      "req": [
+        3,
+        71
+      ],
+      "status": "UNSAT",
+      "nodes": 411141
+    },
+    {
+      "kind": "grid",
+      "d": 214,
+      "K": 11,
+      "req": [
+        2
+      ],
+      "status": "UNSAT",
+      "nodes": 96882
+    },
+    {
+      "kind": "grid",
+      "d": 215,
+      "K": 11,
+      "req": [
+        5,
+        43
+      ],
+      "status": "UNSAT",
+      "nodes": 179524
+    },
+    {
+      "kind": "grid",
+      "d": 218,
+      "K": 11,
+      "req": [
+        2
+      ],
+      "status": "UNSAT",
+      "nodes": 53302
+    },
+    {
+      "kind": "grid",
+      "d": 219,
+      "K": 11,
+      "req": [
+        3,
+        73
+      ],
+      "status": "UNSAT",
+      "nodes": 243363
+    },
+    {
+      "kind": "grid",
+      "d": 226,
+      "K": 11,
+      "req": [
+        2,
+        113
+      ],
+      "status": "UNSAT",
+      "nodes": 211499
+    },
+    {
+      "kind": "grid",
+      "d": 235,
+      "K": 12,
+      "req": [
+        5,
+        47
+      ],
+      "status": "UNSAT",
+      "nodes": 223184
+    }
+  ],
+  "square_branches": [
+    {
+      "p": 17,
+      "d": 289,
+      "branch": 0,
+      "status": "UNSAT",
+      "nodes": 6741
+    },
+    {
+      "p": 19,
+      "d": 361,
+      "branch": 0,
+      "status": "UNSAT",
+      "nodes": 1480
+    },
+    {
+      "p": 19,
+      "d": 361,
+      "branch": 1,
+      "status": "UNSAT",
+      "nodes": 372
+    },
+    {
+      "p": 19,
+      "d": 361,
+      "branch": 2,
+      "status": "UNSAT",
+      "nodes": 8
+    }
+  ],
+  "total_nodes": 3235173,
+  "new_primes": [
+    101,
+    107,
+    109,
+    157,
+    173,
+    191,
+    193,
+    197,
+    199,
+    211
+  ],
+  "mandatory_prime_count": 42,
+  "product_divisor": "62259053810080181028358181598692389127200799989801254096663270644857199401784880",
+  "log_lower": 183.7329412210368,
+  "log_upper": 1043.4091819845203
+}
