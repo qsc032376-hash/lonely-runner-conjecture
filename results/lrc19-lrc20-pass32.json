@@ -1,0 +1,136 @@
+{
+  "tracks": {
+    "19": {
+      "prime_count": 30,
+      "new_primes": [
+        19,
+        163
+      ],
+      "new_composites": [
+        93,
+        94,
+        133
+      ],
+      "product_divisor": "609815626429355551340258999454779507697238738409520",
+      "log_lower": 116.93724112343912,
+      "log_upper": 1043.4091819845203,
+      "scan_counts": {
+        "SAT": 474,
+        "UNSAT": 1
+      },
+      "grid_counts": {
+        "SAT": 145,
+        "UNSAT": 1,
+        "UNKNOWN": 26
+      }
+    },
+    "20": {
+      "prime_count": 33,
+      "new_primes": [
+        163,
+        211
+      ],
+      "new_composites": [
+        93,
+        94,
+        134
+      ],
+      "product_divisor": "4251679064006196246899533583105682926569210382619077334960",
+      "log_lower": 132.6946642794596,
+      "log_upper": 573.4708476763475,
+      "scan_counts": {
+        "SAT": 472,
+        "UNSAT": 1
+      },
+      "grid_counts": {
+        "SAT": 142,
+        "UNSAT": 2,
+        "UNKNOWN": 27
+      }
+    }
+  },
+  "prime_decisive": [
+    {
+      "p": 163,
+      "K": 8,
+      "status": "UNSAT",
+      "nodes": 1378009,
+      "cap": 2000000
+    },
+    {
+      "p": 211,
+      "K": 10,
+      "status": "UNSAT",
+      "nodes": 829514,
+      "cap": 2000000
+    }
+  ],
+  "prime_unknown": [
+    157,
+    173,
+    179,
+    181,
+    191,
+    193,
+    197,
+    199
+  ],
+  "prime_unknown_scope": "Tested K values 8,9,9,9,10,10,10,10 respectively; earlier smaller-K exclusions retained.",
+  "composite_decisive": [
+    {
+      "d": 94,
+      "method": "all-denominator count",
+      "tracks": [
+        19,
+        20
+      ],
+      "nodes": 3
+    },
+    {
+      "d": 93,
+      "method": "full grid plus divisor obligations",
+      "tracks": [
+        19,
+        20
+      ],
+      "nodes": 11366
+    },
+    {
+      "d": 134,
+      "method": "full grid plus divisor obligations",
+      "tracks": [
+        20
+      ],
+      "nodes": 487
+    },
+    {
+      "d": 133,
+      "method": "boundary weighted unit cover",
+      "tracks": [
+        19
+      ],
+      "nodes": 176864
+    }
+  ],
+  "boundary_unknown": [
+    209,
+    247,
+    323
+  ],
+  "prior_composite_recheck": [
+    35,
+    91,
+    169,
+    221,
+    133,
+    247,
+    323
+  ],
+  "prime_square_unresolved": [
+    289,
+    361
+  ],
+  "archive_sha256": "6808d00ddd5e2d3099d97276e3b9571f6f8542cece95997353fd589dbfab55ac",
+  "status": "PASS",
+  "scope": "New necessary conditions for the twelve-frequency obstruction. No rank increase or complete LRC proof."
+}
