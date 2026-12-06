@@ -1,0 +1,17 @@
+{
+ "results": {
+  "honest_subcertificate": "accepted",
+  "omitted_child": "rejected: FAILED: mod 333 recomputed 41 children, claimed 40, missing 1, extra 0",
+  "extra_child": "rejected: FAILED: mod 333 recomputed 41 children, claimed 42, missing 0, extra 1",
+  "duplicate_child": "rejected: FAILED: duplicate entries in claimed list mod 333",
+  "tight_rule_removed": "rejected: FAILED: mod 333 recomputed 42 children, claimed 41, missing 1, extra 0",
+  "forged_empty_level": "rejected: FAILED: mod 333 recomputed 41 children, claimed 0, missing 41, extra 0",
+  "omitted_root_orbit": "rejected: FAILED: mod 111 recomputed 65400 children, claimed 65399, missing 1, extra 0",
+  "truncated_line": "rejected: bad line (truncated?): '1 10 11 12 13 16 31\\n'",
+  "chunk_gap": "rejected: FAILED: chunks do not tile parents at 2",
+  "chunk_failed_status": "rejected: FAILED: bad chunk /tmp/tmp9bi056c1/2.json",
+  "forged_final_child": "rejected: FAILED: mod 999 recomputed 0 children, claimed 1, missing 0, extra 1",
+  "honest_final_subrange": "accepted"
+ },
+ "status": "PASS"
+}

@@ -1,0 +1,45 @@
+{
+ "gate": "q=37",
+ "files": {
+  "cL111.txt": "674de3cebfc6df9abae99764db5f4abc1ee798074eb1b052af9a1412d12a84a7",
+  "cL333.txt": "6f42e6fb823f4ab708ceedabaa618bbc4ea7c860de5e92c25c2894619b7820db",
+  "/home/claude/repo/certificates/youyang/q37/L999.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ },
+ "steps": [
+  {
+   "step": "37->111",
+   "parents": 1,
+   "lifts": 2353961,
+   "div": 1,
+   "tight": 0,
+   "children": 65400
+  },
+  {
+   "step": "111->333",
+   "parents": 65400,
+   "lifts": 132174,
+   "div": 0,
+   "tight": 3,
+   "children": 43973
+  },
+  {
+   "step": "333->999",
+   "parents": 43973,
+   "lifts": 0,
+   "div": 0,
+   "tight": 0,
+   "children": 0
+  }
+ ],
+ "order111": "ee8ad979651dfd72b91ce7adaf577f8dd96a87bc3c0f60bd4cfa9b53a205d578",
+ "status": "VERIFIED",
+ "assumptions": [
+  "WLOG gcd(V)=1",
+  "tight lemma (docs/audit-k18-pass3.md, proved)"
+ ],
+ "not_assumed": [
+  "LRC(18)/HypH(18)",
+  "Silver production data",
+  "H5"
+ ]
+}

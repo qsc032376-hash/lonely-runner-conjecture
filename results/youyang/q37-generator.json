@@ -1,0 +1,56 @@
+{
+ "generator": "scripts/youyang/lift_generic.cpp (g++ -O2)",
+ "steps": {
+  "37->111": {
+   "parents": 1,
+   "nodes": 34529419,
+   "lifts": 2353961,
+   "div": 1,
+   "tight": 0,
+   "surv": 65400
+  },
+  "111->333": {
+   "parents": 65400,
+   "nodes": 50452723509,
+   "lifts": 132174,
+   "div": 0,
+   "tight": 3,
+   "surv": 43973
+  },
+  "333->999": {
+   "parents": 43973,
+   "nodes": 804701498,
+   "lifts": 0,
+   "div": 0,
+   "tight": 0,
+   "surv": 0
+  },
+  "333->666_alternative": {
+   "parents": 43973,
+   "nodes": 10439421,
+   "lifts": 43973,
+   "div": 43973,
+   "tight": 0,
+   "surv": 0
+  },
+  "37->74_dyadic_crosscheck": {
+   "nodes": 91535,
+   "lifts": 16156,
+   "div": 1,
+   "surv": 905,
+   "matches_repo_audit_k18_pass3": true
+  }
+ },
+ "q31_exploration": {
+  "root_orbits": 46,
+  "31->93": {
+   "parents": 46,
+   "nodes": 1820231956,
+   "lifts": 142463018,
+   "div": 46,
+   "tight": 0,
+   "surv": 14011742
+  },
+  "status": "UNKNOWN (not closed)"
+ }
+}
