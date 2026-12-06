@@ -1,0 +1,43 @@
+{
+ "q": 31,
+ "status": "UNKNOWN",
+ "root_orbits": 46,
+ "levels": {
+  "31->62": {
+   "parents": 46,
+   "orbits": 740681,
+   "nodes": 9142150,
+   "lifts": 2325638,
+   "div": 46
+  },
+  "31->93": {
+   "parents": 46,
+   "orbits": 14011742,
+   "nodes": 1820231956
+  },
+  "62->124_sample": {
+   "parents": 300,
+   "orbits": 260495,
+   "nodes": 8621580
+  },
+  "62->186_sample": {
+   "parents": 300,
+   "orbits": 1931970,
+   "nodes": 1351771074
+  },
+  "124->248_sample": {
+   "parents": 300,
+   "orbits": 5661,
+   "nodes": 1283948
+  },
+  "248->496_sample": {
+   "parents": 300,
+   "orbits": 0,
+   "nodes": 87588
+  }
+ },
+ "estimate_core_hours": [
+  100,
+  300
+ ]
+}
