@@ -1,0 +1,120 @@
+{
+  "LRC19": {
+    "rechecked_pass27_types": 243378,
+    "initial_denominators": [
+      2,
+      3,
+      4,
+      8,
+      9,
+      16
+    ],
+    "initial_type_counts": [
+      1,
+      1,
+      33,
+      28,
+      1,
+      1
+    ],
+    "mod3_search": [
+      {
+        "q": 2,
+        "types": 1,
+        "nodes": 118,
+        "points_per_type": 38
+      },
+      {
+        "q": 4,
+        "types": 33,
+        "nodes": 1719,
+        "points_per_type": 76
+      },
+      {
+        "q": 8,
+        "types": 28,
+        "nodes": 1083,
+        "points_per_type": 152
+      },
+      {
+        "q": 16,
+        "types": 1,
+        "nodes": 47,
+        "points_per_type": 304
+      }
+    ],
+    "q3_mod5_counts": [
+      3,
+      3,
+      3,
+      3
+    ],
+    "q9_mod27": {
+      "modulus": 513,
+      "points": 203,
+      "lifts_tested": 177147,
+      "survivors": 0
+    },
+    "total_types": 65,
+    "remaining_types": 0,
+    "strict_11_frequency_margin": "1/20944454065920000000",
+    "auxiliary_rank_profile": [
+      1,
+      3,
+      5,
+      7,
+      9,
+      11,
+      68,
+      140,
+      236,
+      236
+    ],
+    "bounded_11_frequency_normalized_max": "551169843840000000",
+    "new_rank11_cutoff": "1487056238680319999929",
+    "transfer_n": "20944454065920000000",
+    "transfer_k": 71,
+    "transfer_ratio_upper": "11505132238359375/18014398509481984"
+  },
+  "LRC20": {
+    "cutoff": 868,
+    "rank_lower_bound": 11,
+    "collision_beta": "13/250",
+    "cyclic_regressions": 7342,
+    "small_order_checks": 9999,
+    "collision_cases": [
+      [
+        17,
+        1,
+        3
+      ],
+      [
+        17,
+        2,
+        2
+      ],
+      [
+        17,
+        3,
+        1
+      ],
+      [
+        19,
+        1,
+        2
+      ],
+      [
+        19,
+        2,
+        1
+      ]
+    ]
+  },
+  "status": "PASS",
+  "scope": "Actually executed three scripts and re-ran pass27. New rank11 consequence relies on the previously derived critical-grid reduction, classical LRC through six moving frequencies, Chen-Cusick ten/eleven-frequency bound, coalescence and centered transfer. No full conjecture proof or formal verification.",
+  "local_sha256": {
+    "critical_script": "62ab78b76d0ca9f7f5a9a83d2a97734df8871dbd743c19e86e4f8e551cfb2631",
+    "margin_script": "c998279bc76c31bc0c4d8be7fbc81045e7ab4ca570f74d149c6ef5620fdd4218",
+    "collision_script": "0cbaa42cc7d00e6816f425256984dd9e2cf787da5f583dead1c62770250f04b8"
+  }
+}
