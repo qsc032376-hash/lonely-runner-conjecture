@@ -1,0 +1,78 @@
+{
+  "scope": "Independent of recent high-runner claims; classical LRC through six moving speeds and Chen-Cusick; not full LRC19",
+  "decisive_gates": 107,
+  "unsat": 107,
+  "unknown": 0,
+  "nodes": 10671653,
+  "eleven": {
+    "beta": "203667/3800000",
+    "profile": [
+      1,
+      3,
+      5,
+      7,
+      9,
+      12,
+      31,
+      53,
+      283,
+      283
+    ],
+    "prime_count": 81,
+    "log_lower": 429.48410749577147,
+    "log_upper": 427.0397254001797
+  },
+  "twelve": {
+    "beta": "506897/9500000",
+    "profile": [
+      1,
+      3,
+      5,
+      7,
+      9,
+      12,
+      31,
+      53,
+      272,
+      272,
+      8396
+    ],
+    "prime_count": 107,
+    "log_lower": 598.4514191680347,
+    "log_upper": 592.9442250934984
+  },
+  "rank12": {
+    "D": 2603,
+    "h": "363/500000",
+    "mass_lower": "115210749137921027742732339/6400000000000000000000000"
+  },
+  "conditional": [
+    {
+      "rank": 15,
+      "D": 147,
+      "h": "3/304",
+      "Z": 18.258530638441368
+    },
+    {
+      "rank": 16,
+      "D": 247,
+      "h": "2/323",
+      "Z": 18.323095985881643
+    },
+    {
+      "rank": 17,
+      "D": 565,
+      "h": "1/342",
+      "Z": 18.041519513620273
+    }
+  ],
+  "rank13_probe": {
+    "tested": 69,
+    "unsat": 13,
+    "sat_relaxations": 23,
+    "unknown": 33,
+    "nodes": 354349
+  },
+  "archive_sha256": "3adf2487410395b9867452039f8ae350c72ecec45eec60a84098426707c2b16e",
+  "formalization": "not Lean verified"
+}
